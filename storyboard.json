@@ -1070,7 +1070,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P56_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_4sioHtyzdgqCryteOv9YSMj1nYzWGRVI.mp4",
+    "video_url": null,
     "skip_night": false,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P56_0.png",
     "last_frame": null,
@@ -1088,7 +1088,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P57_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_Yj6RvigFrtC0zttqC5cxQn5nEdStDgzr.mp4",
+    "video_url": null,
     "skip_night": false,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P57_0.png",
     "last_frame": null,
@@ -1700,7 +1700,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P56_v_start.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_WRIqw00Jw301o7KYg3hMvElkRj1Hz2km.mp4",
+    "video_url": null,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P56_v_start.png",
     "last_frame": null,
     "seconds": "6",
@@ -1719,7 +1719,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P57_v_start.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_pUpvLaY3uaz7txYtx9GyTzVY3ftYnSnE.mp4",
+    "video_url": null,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P57_v_start.png",
     "last_frame": null,
     "seconds": "8",
