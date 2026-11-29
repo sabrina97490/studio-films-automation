@@ -138,7 +138,7 @@
   {
     "ident": "P07",
     "title": "Ses mains tremblent sur la feuille",
-    "anim_prompt": "Painterly animated medium close-up in a classroom, morning light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nThe boy with messy chestnut-auburn hair in a coral cable-knit sweater stands in front of the green chalkboard, holding a sheet of paper at chest height. His eyes stay lowered on the paper. His fingers tighten on the edges and tremble very slightly; the sheet quivers. He swallows, his lips press tighter, his eyes blink once. He never raises the sheet, never speaks. The chalkboard behind stays blurred and still. A faint paper rustle.\n\nPrompt négatif :sheet raised, sheet covering the face, boy talking, boy crying, red cheeks, writing on the paper, big shaking.",
+    "anim_prompt": "Painterly animated insert in a classroom, morning light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nA boy's two small hands with coral knitted cuffs hold a completely blank sheet of paper at chest height. The fingers tighten on the edges and tremble very slightly, with fear; the sheet quivers a little. The hands never let go, the sheet stays blank. The green chalkboard behind stays blurred and still. A faint paper rustle.",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P07_0.png"
@@ -151,7 +151,7 @@
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P07_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Painterly animated medium close-up in a classroom, morning light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nThe boy with messy chestnut-auburn hair in a coral cable-knit sweater stands in front of the green chalkboard, holding a sheet of paper at chest height. His eyes stay lowered on the paper. His fingers tighten on the edges and tremble very slightly; the sheet quivers. He swallows, his lips press tighter, his eyes blink once. He never raises the sheet, never speaks. The chalkboard behind stays blurred and still. A faint paper rustle.\n\nPrompt négatif :sheet raised, sheet covering the face, boy talking, boy crying, red cheeks, writing on the paper, big shaking.\nKeep characters, clothing and set consistent with the first frame.",
+    "video_prompt": "Painterly animated insert in a classroom, morning light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nA boy's two small hands with coral knitted cuffs hold a completely blank sheet of paper at chest height. The fingers tighten on the edges and tremble very slightly, with fear; the sheet quivers a little. The hands never let go, the sheet stays blank. The green chalkboard behind stays blurred and still. A faint paper rustle.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
@@ -172,19 +172,6 @@
     "last_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P08_1.png",
     "seconds": "4",
     "video_prompt": "Painted extreme close-up, locked-off camera, no zoom, no camera movement, exactly like the first and last frames. Thick gouache and oil brushstrokes, the painting style never changes.\n\nOn top of the boy's coral knitted shoulder sits the tiny folded paper figure (cream notebook paper with pale-blue lines, no face), slumped, head down. The ear, the jaw, the hair and the blurred classroom behind never move.\n\n0.0 to 0.8 s: everything is still. 0.8 to 2.4 s: with a soft paper rustle, the figure slowly straightens up, stands on the shoulder, turns its body toward the ear at the top left and leans its blank head close to the ear, one tiny arm raised as if whispering, until it matches the last frame exactly. It rises in one single smooth movement: it never curls up into a ball first, never turns its back to the ear, never faces the classroom, never waves. From 2.4 s to the end: the figure holds that pose, perfectly still. Only the paper figure moves. A single soft paper rustle at 0.8 s.\nThe shot starts exactly on the first frame and moves with smooth, continuous motion to end exactly on the composition of the last frame. Keep characters, clothing, props and set identical between the two frames.",
-    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
-    "project_name": "Et si - Episode 6 (Souffleur)"
-  },
-  {
-    "ident": "P09",
-    "title": "Le papier parle",
-    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
-    "images": [],
-    "video_url": null,
-    "first_frame": null,
-    "last_frame": null,
-    "seconds": "4",
-    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
@@ -291,19 +278,6 @@
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
   {
-    "ident": "P15",
-    "title": "Le papier sur l'épaule de l'enfant (pull corail)",
-    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
-    "images": [],
-    "video_url": null,
-    "first_frame": null,
-    "last_frame": null,
-    "seconds": "4",
-    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
-    "project_name": "Et si - Episode 6 (Souffleur)"
-  },
-  {
     "ident": "P16",
     "title": "L'épaule est celle d'un jeune homme (veste, écharpe corail)",
     "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
@@ -371,22 +345,9 @@
     ],
     "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_YX9AcHfB3gdp5jwqa41o3dAe5sNsdwDd.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P19_0.png",
-    "last_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P19_2.png",
+    "last_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P19_1.png",
     "seconds": "4",
     "video_prompt": "Painted extreme close-up, locked-off camera, no zoom, no camera movement, exactly like the first and last frames. Thick gouache and oil brushstrokes, the painting style never changes.\n\nOn top of the young man's faded denim shoulder, next to his coral scarf, sits the tiny folded paper figure (cream notebook paper with pale-blue lines, no face), slumped, head down. The ear, the jaw, the hair and the blurred café behind never move.\n\n0.0 to 0.8 s: everything is still. 0.8 to 2.4 s: with a soft paper rustle, the figure slowly straightens up, stands on the shoulder, turns its body toward the ear at the top left and leans its blank head close to the ear, one tiny arm raised as if whispering, until it matches the last frame exactly. It rises in one single smooth movement: it never curls up into a ball first, never turns its back to the ear, never faces the classroom, never waves. From 2.4 s to the end: the figure holds that pose, perfectly still. Only the paper figure moves. A single soft paper rustle at 0.8 s.\nThe shot starts exactly on the first frame and moves with smooth, continuous motion to end exactly on the composition of the last frame. Keep characters, clothing, props and set identical between the two frames.",
-    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
-    "project_name": "Et si - Episode 6 (Souffleur)"
-  },
-  {
-    "ident": "P20",
-    "title": "Le papier parle",
-    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
-    "images": [],
-    "video_url": null,
-    "first_frame": null,
-    "last_frame": null,
-    "seconds": "4",
-    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
@@ -438,6 +399,57 @@
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "Painterly animated insert on a round marble café table, golden late-afternoon light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nOn the left, the young man's hand in a faded denim cuff lies flat on the table, tense. From the right, the young woman's hand in a mustard-cream knitted sleeve slowly comes down and rests gently on top of his hand, and stays there. After a moment, his fingers relax a little under hers. The cups and the flowers never move. A soft light laugh off screen.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P23b",
+    "title": "Les mains, le jour du mariage",
+    "anim_prompt": "A wedding table seen from above at an angle, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, no camera movement.\nThe woman's hand in a cream lace sleeve rests on top of the man's hand in a dark indigo suit cuff. Her thumb slowly strokes the back of his hand once, very gently; his fingers turn a little to hold hers. Both thin gold wedding rings stay visible and do not change.\nA coral rose petal drifts down slowly and lands on the tablecloth. The bubbles rise in the champagne glass. Warm golden light flickers softly.\nSound: soft murmur of a wedding party far away, a glass clinks.\n\nNegatif prompt : faces, extra fingers, fused fingers, rings changing or disappearing, hands moving away, camera movement, zoom, text.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P23b_0.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P23b_0.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "A wedding table seen from above at an angle, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, no camera movement.\nThe woman's hand in a cream lace sleeve rests on top of the man's hand in a dark indigo suit cuff. Her thumb slowly strokes the back of his hand once, very gently; his fingers turn a little to hold hers. Both thin gold wedding rings stay visible and do not change.\nA coral rose petal drifts down slowly and lands on the tablecloth. The bubbles rise in the champagne glass. Warm golden light flickers softly.\nSound: soft murmur of a wedding party far away, a glass clinks.\n\nNegatif prompt : faces, extra fingers, fused fingers, rings changing or disappearing, hands moving away, camera movement, zoom, text.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P23c",
+    "title": "La sortie de la mairie",
+    "anim_prompt": "A newly married couple comes down the stone steps of a small town hall, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nHand in hand, they walk down one step together. The woman in the cream lace dress laughs, head slightly tilted back. The young man in the dark indigo suit turns his head toward her and smiles shyly. In his left buttonhole, the tiny folded paper figure stays perfectly still and the same size.\nCoral and cream rose petals keep falling slowly around them, thrown by blurred guests at the edges of the frame who raise their arms.\nSound: applause and cheerful voices, church bells far away.\n\nNegatif prompt : the paper figure moving, growing or falling, a real flower in the buttonhole, a face on the paper figure, guests' faces in focus, the couple running, kissing, veil, text on the building",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P23c_0.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P23c_0.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "A newly married couple comes down the stone steps of a small town hall, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nHand in hand, they walk down one step together. The woman in the cream lace dress laughs, head slightly tilted back. The young man in the dark indigo suit turns his head toward her and smiles shyly. In his left buttonhole, the tiny folded paper figure stays perfectly still and the same size.\nCoral and cream rose petals keep falling slowly around them, thrown by blurred guests at the edges of the frame who raise their arms.\nSound: applause and cheerful voices, church bells far away.\n\nNegatif prompt : the paper figure moving, growing or falling, a real flower in the buttonhole, a face on the paper figure, guests' faces in focus, the couple running, kissing, veil, text on the building\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P23c-V",
+    "title": "La sortie de la mairie, version verticale",
+    "anim_prompt": "A newly married couple comes down the stone steps of a small town hall, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nHand in hand, they walk down one step together. The woman in the cream lace dress laughs, head slightly tilted back. The young man in the dark indigo suit turns his head toward her and smiles shyly. In his left buttonhole, the tiny folded paper figure stays perfectly still and the same size.\nCoral and cream rose petals keep falling slowly around them, thrown by blurred guests at the edges of the frame who raise their arms.\nSound: applause and cheerful voices, church bells far away.\n\nNegatif prompt : the paper figure moving, growing or falling, a real flower in the buttonhole, a face on the paper figure, guests' faces in focus, the couple running, kissing, veil, text on the building",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P23c-V_0.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P23c-V_0.png",
+    "last_frame": null,
+    "seconds": "5",
+    "video_prompt": "A newly married couple comes down the stone steps of a small town hall, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nHand in hand, they walk down one step together. The woman in the cream lace dress laughs, head slightly tilted back. The young man in the dark indigo suit turns his head toward her and smiles shyly. In his left buttonhole, the tiny folded paper figure stays perfectly still and the same size.\nCoral and cream rose petals keep falling slowly around them, thrown by blurred guests at the edges of the frame who raise their arms.\nSound: applause and cheerful voices, church bells far away.\n\nNegatif prompt : the paper figure moving, growing or falling, a real flower in the buttonhole, a face on the paper figure, guests' faces in focus, the couple running, kissing, veil, text on the building\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
@@ -637,7 +649,7 @@
   {
     "ident": "P35",
     "title": "Une salle de cérémonie",
-    "anim_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nThe man in a navy suit walks slowly down the aisle toward the wooden lectern, his back to us, a few calm steps.\nOn the left, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling; she slowly strokes the little girl's back once. The little girl rests her cheek against her mother's chest, eyes half closed.\nThe guests stay seated and still. Soft dust in the window light. The father's portrait on the easel does not move.\nSound: a soft cough in the room, footsteps on the wooden floor, no music, no voices.\n\nNegatif prompt : camera cut, change of angle, sudden zoom, camera shake, sudden jump, extra hands, extra fingers, malformed hands, extra people, people appearing or disappearing, duplicated objects, objects appearing or disappearing, text, letters, subtitles, logo, photorealistic rendering, smooth 3D look, background music, dialogue audio, smiling, laughing, happy faces, the woman looking up, the little girl looking up, guests turning around, the portrait moving, the man turning to face the camera",
+    "anim_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nThe man in a navy suit walks slowly down the aisle toward the wooden lectern, his back to us, a few calm steps.\nOn the left, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling; she slowly strokes the little girl's back once. The little girl rests her cheek against her mother's chest, eyes half closed.\nThe guests stay seated and still. Soft dust in the window light. The father's portrait on the easel does not move.\nSound: a soft cough in the room, footsteps on the wooden floor, no music, no voices.",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P35_0.png"
@@ -647,14 +659,14 @@
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P35_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nThe man in a navy suit walks slowly down the aisle toward the wooden lectern, his back to us, a few calm steps.\nOn the left, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling; she slowly strokes the little girl's back once. The little girl rests her cheek against her mother's chest, eyes half closed.\nThe guests stay seated and still. Soft dust in the window light. The father's portrait on the easel does not move.\nSound: a soft cough in the room, footsteps on the wooden floor, no music, no voices.\n\nNegatif prompt : camera cut, change of angle, sudden zoom, camera shake, sudden jump, extra hands, extra fingers, malformed hands, extra people, people appearing or disappearing, duplicated objects, objects appearing or disappearing, text, letters, subtitles, logo, photorealistic rendering, smooth 3D look, background music, dialogue audio, smiling, laughing, happy faces, the woman looking up, the little girl looking up, guests turning around, the portrait moving, the man turning to face the camera\nKeep characters, clothing and set consistent with the first frame.",
+    "video_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nThe man in a navy suit walks slowly down the aisle toward the wooden lectern, his back to us, a few calm steps.\nOn the left, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling; she slowly strokes the little girl's back once. The little girl rests her cheek against her mother's chest, eyes half closed.\nThe guests stay seated and still. Soft dust in the window light. The father's portrait on the easel does not move.\nSound: a soft cough in the room, footsteps on the wooden floor, no music, no voices.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
   {
     "ident": "P36",
     "title": "Ses mains déplient une feuille de discours",
-    "anim_prompt": "Painterly animated medium close-up at a wooden lectern in a ceremony room, soft lavender light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nThe man in a navy suit and coral tie, eyes lowered, slowly finishes unfolding the half-folded sheet of paper he holds at chest height: the last fold opens, he flattens it slightly between his fingers. His fingers tremble very slightly. He swallows, his lips press together. He never raises the sheet, never speaks. The tiny paper figure on his shoulder stays still. The room behind stays blurred and still. A faint paper rustle.\n\nNegatif prompt : sheet raised, sheet covering the face, man talking, man crying, writing on the paper, paper figure moving, big shaking, extra fingers",
+    "anim_prompt": "Painterly animated insert at a wooden lectern, soft lavender daylight, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nA man's two hands with navy suit cuffs and cream shirt cuffs unfold a sheet of paper folded in four, flatten it on the slanted top of the lectern and hold its edges. The fingers tremble very slightly. The sheet stays completely blank. The room behind stays blurred and still. A soft paper rustle.",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P36_0.png"
@@ -664,7 +676,7 @@
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P36_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Painterly animated medium close-up at a wooden lectern in a ceremony room, soft lavender light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nThe man in a navy suit and coral tie, eyes lowered, slowly finishes unfolding the half-folded sheet of paper he holds at chest height: the last fold opens, he flattens it slightly between his fingers. His fingers tremble very slightly. He swallows, his lips press together. He never raises the sheet, never speaks. The tiny paper figure on his shoulder stays still. The room behind stays blurred and still. A faint paper rustle.\n\nNegatif prompt : sheet raised, sheet covering the face, man talking, man crying, writing on the paper, paper figure moving, big shaking, extra fingers\nKeep characters, clothing and set consistent with the first frame.",
+    "video_prompt": "Painterly animated insert at a wooden lectern, soft lavender daylight, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nA man's two hands with navy suit cuffs and cream shirt cuffs unfold a sheet of paper folded in four, flatten it on the slanted top of the lectern and hold its edges. The fingers tremble very slightly. The sheet stays completely blank. The room behind stays blurred and still. A soft paper rustle.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
@@ -708,7 +720,7 @@
   {
     "ident": "P39",
     "title": "L'index de Hugo se pose doucement sur le papier : « chut »",
-    "anim_prompt": "Painterly animated medium close-up at a wooden lectern, soft lavender light, thick visible gouache and oil brushstrokes, exactly like the first and last frames. The camera stays completely still. One continuous take with no cuts.\n\nThe man in a navy suit and coral tie looks down at his left shoulder, where the tiny folded paper figure (cream notebook paper with pale-blue lines, no face) leans toward his ear. Very slowly and gently, his right index finger comes down and rests on top of the figure's head, like a \"shh\". The figure stops leaning and stands still under his finger. His face softens, almost a smile. The room behind stays blurred and still. Complete silence.",
+    "anim_prompt": "Painted extreme close-up, locked-off camera, no zoom, no camera movement, exactly like the first and last frames. Thick gouache and oil brushstrokes, the painting style never changes.\n\nOn the navy suit shoulder, the tiny folded paper figure (cream notebook paper with pale-blue lines, no face) leans toward the man's ear. His right index finger, coming from the top right, descends very slowly and gently, and its tip comes to rest on top of the figure's head, softly, like a \"shh\". The figure stops leaning and stands still under the finger, until it matches the last frame. The shoulder, the ear and the background never move. Complete silence.",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P39_0.png"
@@ -721,7 +733,7 @@
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P39_0.png",
     "last_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P39_1.png",
     "seconds": "4",
-    "video_prompt": "Painterly animated medium close-up at a wooden lectern, soft lavender light, thick visible gouache and oil brushstrokes, exactly like the first and last frames. The camera stays completely still. One continuous take with no cuts.\n\nThe man in a navy suit and coral tie looks down at his left shoulder, where the tiny folded paper figure (cream notebook paper with pale-blue lines, no face) leans toward his ear. Very slowly and gently, his right index finger comes down and rests on top of the figure's head, like a \"shh\". The figure stops leaning and stands still under his finger. His face softens, almost a smile. The room behind stays blurred and still. Complete silence.\nThe shot starts exactly on the first frame and moves with smooth, continuous motion to end exactly on the composition of the last frame. Keep characters, clothing, props and set identical between the two frames.",
+    "video_prompt": "Painted extreme close-up, locked-off camera, no zoom, no camera movement, exactly like the first and last frames. Thick gouache and oil brushstrokes, the painting style never changes.\n\nOn the navy suit shoulder, the tiny folded paper figure (cream notebook paper with pale-blue lines, no face) leans toward the man's ear. His right index finger, coming from the top right, descends very slowly and gently, and its tip comes to rest on top of the figure's head, softly, like a \"shh\". The figure stops leaning and stands still under the finger, until it matches the last frame. The shoulder, the ear and the background never move. Complete silence.\nThe shot starts exactly on the first frame and moves with smooth, continuous motion to end exactly on the composition of the last frame. Keep characters, clothing, props and set identical between the two frames.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
@@ -779,17 +791,17 @@
   {
     "ident": "P43",
     "title": "Hugo continue de parler, mais on n'entend plus les mots",
-    "anim_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nAt the far lectern, the man in a navy suit and coral tie, clean-shaven, speaks gently, hands resting on the lectern, a small nod, eyes lowered toward his notes.\nOn the left, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling. The little girl rests her cheek against her mother's chest, eyes half closed.\nThe guests stay seated and still, listening. Soft dust in the window light. The father's portrait on the easel does not move.\nSound: a quiet room tone, no music, no audible words.\n\nNegatif prompt : camera cut, change of angle, sudden zoom, camera shake, sudden jump, extra hands, extra fingers, malformed hands, extra people, people appearing or disappearing, duplicated objects, objects appearing or disappearing, text, letters, subtitles, logo, photorealistic rendering, smooth 3D look, background music, dialogue audio, smiling, laughing, happy faces, moustache on the speaker, the speaker leaving the lectern, guests turning around, the portrait moving, audible speech",
+    "anim_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nIn the foreground, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling; she slowly strokes the girl's back once. The little girl nestles her cheek against her mother's chest and closes her eyes.\nFar away at the lectern, the man in a navy suit speaks gently, hands on the lectern. The guests stay seated and still. The father's portrait on the easel does not move. Soft dust in the window light.\nSound: a quiet room tone, no music, no audible words.",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P43_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_O9bdNi0ajTEk453wN35WDuA81d0rvbA1.mp4",
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_iuId1UMAUWMnw6FPHHiNAk3KTbbRQceZ.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P43_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nAt the far lectern, the man in a navy suit and coral tie, clean-shaven, speaks gently, hands resting on the lectern, a small nod, eyes lowered toward his notes.\nOn the left, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling. The little girl rests her cheek against her mother's chest, eyes half closed.\nThe guests stay seated and still, listening. Soft dust in the window light. The father's portrait on the easel does not move.\nSound: a quiet room tone, no music, no audible words.\n\nNegatif prompt : camera cut, change of angle, sudden zoom, camera shake, sudden jump, extra hands, extra fingers, malformed hands, extra people, people appearing or disappearing, duplicated objects, objects appearing or disappearing, text, letters, subtitles, logo, photorealistic rendering, smooth 3D look, background music, dialogue audio, smiling, laughing, happy faces, moustache on the speaker, the speaker leaving the lectern, guests turning around, the portrait moving, audible speech\nKeep characters, clothing and set consistent with the first frame.",
+    "video_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nIn the foreground, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling; she slowly strokes the girl's back once. The little girl nestles her cheek against her mother's chest and closes her eyes.\nFar away at the lectern, the man in a navy suit speaks gently, hands on the lectern. The guests stay seated and still. The father's portrait on the easel does not move. Soft dust in the window light.\nSound: a quiet room tone, no music, no audible words.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
@@ -816,7 +828,7 @@
   {
     "ident": "P45",
     "title": "Le soir, chez lui",
-    "anim_prompt": "Painterly animated close-up seen from above, evening lamplight, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nTwo hands smooth the sheet of paper lying in the open drawer one last time, then place themselves on the front of the drawer and slowly push it straight in, in one smooth movement, until it is closed and flush with the chest. The drawer slides straight in like a rigid wooden box. Everything else stays perfectly still. A soft wooden sound as the drawer closes.\n\nNegatif prompt : drawer bending, drawer twisting, drawer deforming, wood melting, furniture changing shape, paper flying, extra fingers",
+    "anim_prompt": "Painterly animated scene on a landing at evening, warm lamplight, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nThe man in a cream shirt with a loosened coral tie smooths the small flat sheet of notebook paper inside the open top drawer of the chest of drawers, carefully, almost tenderly, looking down at it. Then he slowly pushes the drawer closed with both hands. The child's door on the right stays closed. The soft wooden sound of the drawer closing.",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P45_0.png"
@@ -827,9 +839,9 @@
     ],
     "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_stEINaIkYCsD6OMWC2bJF2TuDCBkhq82.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P45_0.png",
-    "last_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P45_1.png",
+    "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Painterly animated close-up seen from above, evening lamplight, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nTwo hands smooth the sheet of paper lying in the open drawer one last time, then place themselves on the front of the drawer and slowly push it straight in, in one smooth movement, until it is closed and flush with the chest. The drawer slides straight in like a rigid wooden box. Everything else stays perfectly still. A soft wooden sound as the drawer closes.\n\nNegatif prompt : drawer bending, drawer twisting, drawer deforming, wood melting, furniture changing shape, paper flying, extra fingers\nThe shot starts exactly on the first frame and moves with smooth, continuous motion to end exactly on the composition of the last frame. Keep characters, clothing, props and set identical between the two frames.",
+    "video_prompt": "Painterly animated scene on a landing at evening, warm lamplight, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nThe man in a cream shirt with a loosened coral tie smooths the small flat sheet of notebook paper inside the open top drawer of the chest of drawers, carefully, almost tenderly, looking down at it. Then he slowly pushes the drawer closed with both hands. The child's door on the right stays closed. The soft wooden sound of the drawer closing.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
@@ -976,19 +988,6 @@
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
   {
-    "ident": "P54",
-    "title": "Le papier parle",
-    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
-    "images": [],
-    "video_url": null,
-    "first_frame": null,
-    "last_frame": null,
-    "seconds": "4",
-    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
-    "project_name": "Et si - Episode 6 (Souffleur)"
-  },
-  {
     "ident": "P55",
     "title": "Lou, gênée, lève les yeux vers son père",
     "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
@@ -1044,7 +1043,7 @@
     "vertical_of": "P07",
     "aspect_ratio": "9:16",
     "title": "Ses mains tremblent sur la feuille (9:16)",
-    "anim_prompt": "Painterly animated medium close-up in a classroom, morning light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nThe boy with messy chestnut-auburn hair in a coral cable-knit sweater stands in front of the green chalkboard, holding a sheet of paper at chest height. His eyes stay lowered on the paper. His fingers tighten on the edges and tremble very slightly; the sheet quivers. He swallows, his lips press tighter, his eyes blink once. He never raises the sheet, never speaks. The chalkboard behind stays blurred and still. A faint paper rustle.\n\nPrompt négatif :sheet raised, sheet covering the face, boy talking, boy crying, red cheeks, writing on the paper, big shaking.",
+    "anim_prompt": "Painterly animated insert in a classroom, morning light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nA boy's two small hands with coral knitted cuffs hold a completely blank sheet of paper at chest height. The fingers tighten on the edges and tremble very slightly, with fear; the sheet quivers a little. The hands never let go, the sheet stays blank. The green chalkboard behind stays blurred and still. A faint paper rustle.",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P07_v_start.png"
@@ -1054,7 +1053,7 @@
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P07_v_start.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Painterly animated medium close-up in a classroom, morning light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nThe boy with messy chestnut-auburn hair in a coral cable-knit sweater stands in front of the green chalkboard, holding a sheet of paper at chest height. His eyes stay lowered on the paper. His fingers tighten on the edges and tremble very slightly; the sheet quivers. He swallows, his lips press tighter, his eyes blink once. He never raises the sheet, never speaks. The chalkboard behind stays blurred and still. A faint paper rustle.\n\nPrompt négatif :sheet raised, sheet covering the face, boy talking, boy crying, red cheeks, writing on the paper, big shaking.\nKeep characters, clothing and set consistent with the first frame.",
+    "video_prompt": "Painterly animated insert in a classroom, morning light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nA boy's two small hands with coral knitted cuffs hold a completely blank sheet of paper at chest height. The fingers tighten on the edges and tremble very slightly, with fear; the sheet quivers a little. The hands never let go, the sheet stays blank. The green chalkboard behind stays blurred and still. A faint paper rustle.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
@@ -1096,6 +1095,25 @@
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P23c-v",
+    "vertical_of": "P23c",
+    "aspect_ratio": "9:16",
+    "title": "La sortie de la mairie (9:16)",
+    "anim_prompt": "A newly married couple comes down the stone steps of a small town hall, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nHand in hand, they walk down one step together. The woman in the cream lace dress laughs, head slightly tilted back. The young man in the dark indigo suit turns his head toward her and smiles shyly. In his left buttonhole, the tiny folded paper figure stays perfectly still and the same size.\nCoral and cream rose petals keep falling slowly around them, thrown by blurred guests at the edges of the frame who raise their arms.\nSound: applause and cheerful voices, church bells far away.\n\nNegatif prompt : the paper figure moving, growing or falling, a real flower in the buttonhole, a face on the paper figure, guests' faces in focus, the couple running, kissing, veil, text on the building",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P23c_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P23c_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "A newly married couple comes down the stone steps of a small town hall, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nHand in hand, they walk down one step together. The woman in the cream lace dress laughs, head slightly tilted back. The young man in the dark indigo suit turns his head toward her and smiles shyly. In his left buttonhole, the tiny folded paper figure stays perfectly still and the same size.\nCoral and cream rose petals keep falling slowly around them, thrown by blurred guests at the edges of the frame who raise their arms.\nSound: applause and cheerful voices, church bells far away.\n\nNegatif prompt : the paper figure moving, growing or falling, a real flower in the buttonhole, a face on the paper figure, guests' faces in focus, the couple running, kissing, veil, text on the building\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
@@ -1180,7 +1198,7 @@
     "vertical_of": "P35",
     "aspect_ratio": "9:16",
     "title": "Une salle de cérémonie (9:16)",
-    "anim_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nThe man in a navy suit walks slowly down the aisle toward the wooden lectern, his back to us, a few calm steps.\nOn the left, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling; she slowly strokes the little girl's back once. The little girl rests her cheek against her mother's chest, eyes half closed.\nThe guests stay seated and still. Soft dust in the window light. The father's portrait on the easel does not move.\nSound: a soft cough in the room, footsteps on the wooden floor, no music, no voices.\n\nNegatif prompt : camera cut, change of angle, sudden zoom, camera shake, sudden jump, extra hands, extra fingers, malformed hands, extra people, people appearing or disappearing, duplicated objects, objects appearing or disappearing, text, letters, subtitles, logo, photorealistic rendering, smooth 3D look, background music, dialogue audio, smiling, laughing, happy faces, the woman looking up, the little girl looking up, guests turning around, the portrait moving, the man turning to face the camera",
+    "anim_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nThe man in a navy suit walks slowly down the aisle toward the wooden lectern, his back to us, a few calm steps.\nOn the left, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling; she slowly strokes the little girl's back once. The little girl rests her cheek against her mother's chest, eyes half closed.\nThe guests stay seated and still. Soft dust in the window light. The father's portrait on the easel does not move.\nSound: a soft cough in the room, footsteps on the wooden floor, no music, no voices.",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P35_v_start.png"
@@ -1190,7 +1208,7 @@
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P35_v_start.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nThe man in a navy suit walks slowly down the aisle toward the wooden lectern, his back to us, a few calm steps.\nOn the left, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling; she slowly strokes the little girl's back once. The little girl rests her cheek against her mother's chest, eyes half closed.\nThe guests stay seated and still. Soft dust in the window light. The father's portrait on the easel does not move.\nSound: a soft cough in the room, footsteps on the wooden floor, no music, no voices.\n\nNegatif prompt : camera cut, change of angle, sudden zoom, camera shake, sudden jump, extra hands, extra fingers, malformed hands, extra people, people appearing or disappearing, duplicated objects, objects appearing or disappearing, text, letters, subtitles, logo, photorealistic rendering, smooth 3D look, background music, dialogue audio, smiling, laughing, happy faces, the woman looking up, the little girl looking up, guests turning around, the portrait moving, the man turning to face the camera\nKeep characters, clothing and set consistent with the first frame.",
+    "video_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nThe man in a navy suit walks slowly down the aisle toward the wooden lectern, his back to us, a few calm steps.\nOn the left, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling; she slowly strokes the little girl's back once. The little girl rests her cheek against her mother's chest, eyes half closed.\nThe guests stay seated and still. Soft dust in the window light. The father's portrait on the easel does not move.\nSound: a soft cough in the room, footsteps on the wooden floor, no music, no voices.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
@@ -1218,17 +1236,17 @@
     "vertical_of": "P43",
     "aspect_ratio": "9:16",
     "title": "Hugo continue de parler, mais on n'entend plus les mots (9:16)",
-    "anim_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nAt the far lectern, the man in a navy suit and coral tie, clean-shaven, speaks gently, hands resting on the lectern, a small nod, eyes lowered toward his notes.\nOn the left, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling. The little girl rests her cheek against her mother's chest, eyes half closed.\nThe guests stay seated and still, listening. Soft dust in the window light. The father's portrait on the easel does not move.\nSound: a quiet room tone, no music, no audible words.\n\nNegatif prompt : camera cut, change of angle, sudden zoom, camera shake, sudden jump, extra hands, extra fingers, malformed hands, extra people, people appearing or disappearing, duplicated objects, objects appearing or disappearing, text, letters, subtitles, logo, photorealistic rendering, smooth 3D look, background music, dialogue audio, smiling, laughing, happy faces, moustache on the speaker, the speaker leaving the lectern, guests turning around, the portrait moving, audible speech",
+    "anim_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nIn the foreground, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling; she slowly strokes the girl's back once. The little girl nestles her cheek against her mother's chest and closes her eyes.\nFar away at the lectern, the man in a navy suit speaks gently, hands on the lectern. The guests stay seated and still. The father's portrait on the easel does not move. Soft dust in the window light.\nSound: a quiet room tone, no music, no audible words.",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P43_v_start.png"
       }
     ],
-    "video_url": null,
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_zZt3S0E2HCChSmPdE5s6fOKutFUBD2Fi.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P43_v_start.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nAt the far lectern, the man in a navy suit and coral tie, clean-shaven, speaks gently, hands resting on the lectern, a small nod, eyes lowered toward his notes.\nOn the left, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling. The little girl rests her cheek against her mother's chest, eyes half closed.\nThe guests stay seated and still, listening. Soft dust in the window light. The father's portrait on the easel does not move.\nSound: a quiet room tone, no music, no audible words.\n\nNegatif prompt : camera cut, change of angle, sudden zoom, camera shake, sudden jump, extra hands, extra fingers, malformed hands, extra people, people appearing or disappearing, duplicated objects, objects appearing or disappearing, text, letters, subtitles, logo, photorealistic rendering, smooth 3D look, background music, dialogue audio, smiling, laughing, happy faces, moustache on the speaker, the speaker leaving the lectern, guests turning around, the portrait moving, audible speech\nKeep characters, clothing and set consistent with the first frame.",
+    "video_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nIn the foreground, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling; she slowly strokes the girl's back once. The little girl nestles her cheek against her mother's chest and closes her eyes.\nFar away at the lectern, the man in a navy suit speaks gently, hands on the lectern. The guests stay seated and still. The father's portrait on the easel does not move. Soft dust in the window light.\nSound: a quiet room tone, no music, no audible words.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
