@@ -853,17 +853,17 @@
   {
     "ident": "P48",
     "title": "Hugo (44 ans) à la porte",
-    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "anim_prompt": "Close-up of the man with wavy chestnut-auburn hair in a navy overshirt over a cream t-shirt, standing in the doorway of his daughter's bedroom at dusk, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera.\nHe keeps looking down at his little daughter sitting on her bed below him, head slightly tilted down. He breathes slowly; a soft, moved half-smile appears very slowly. His hand stays on the door frame. His eyes never look up.\nSound: a quiet evening room tone, no music, no voices.\n\nNegatif prompt : camera cut, change of angle, sudden zoom, camera shake, sudden jump, extra hands, extra fingers, malformed hands, extra people, people appearing or disappearing, duplicated objects, objects appearing or disappearing, text, letters, subtitles, logo, photorealistic rendering, smooth 3D look, background music, dialogue audio, looking up, looking at the camera, wide smile, teeth, head turning away, walking into the room, hand leaving the door frame",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P48_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_a5vBuoHKQkBeFHIU0PYKC9CJ1G7kXwbN.mp4",
+    "video_url": null,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P48_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "video_prompt": "Close-up of the man with wavy chestnut-auburn hair in a navy overshirt over a cream t-shirt, standing in the doorway of his daughter's bedroom at dusk, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera.\nHe keeps looking down at his little daughter sitting on her bed below him, head slightly tilted down. He breathes slowly; a soft, moved half-smile appears very slowly. His hand stays on the door frame. His eyes never look up.\nSound: a quiet evening room tone, no music, no voices.\n\nNegatif prompt : camera cut, change of angle, sudden zoom, camera shake, sudden jump, extra hands, extra fingers, malformed hands, extra people, people appearing or disappearing, duplicated objects, objects appearing or disappearing, text, letters, subtitles, logo, photorealistic rendering, smooth 3D look, background music, dialogue audio, looking up, looking at the camera, wide smile, teeth, head turning away, walking into the room, hand leaving the door frame\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
