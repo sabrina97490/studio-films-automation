@@ -434,7 +434,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P23b_0.png"
       }
     ],
-    "video_url": null,
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_BbAhrWzTImWT9x3HEODBLuHRBVCidD0y.mp4",
     "skip_night": false,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P23b_0.png",
     "last_frame": null,
@@ -470,8 +470,8 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P23c-V_0.png"
       }
     ],
-    "video_url": null,
-    "skip_night": true,
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_Sh84RHA1sZ2IapMIyUMGyXS34zrMGaQg.mp4",
+    "skip_night": false,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P23c-V_0.png",
     "last_frame": null,
     "seconds": "5",
@@ -1187,7 +1187,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P25_v_start.png"
       }
     ],
-    "video_url": null,
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_nKZGKAm7THLFyzSL8opTwPbTgSIPOpmt.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P25_v_start.png",
     "last_frame": null,
     "seconds": "4",
@@ -1225,7 +1225,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P30_v_start.png"
       }
     ],
-    "video_url": null,
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_A0l3M12JRM48KAgP4kEIoEkLRfVaFsc9.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P30_v_start.png",
     "last_frame": null,
     "seconds": "4",
@@ -1301,7 +1301,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P43_v_start.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_csjHXlm7nn9lt8Qro36FE7pJ7KORRn1v.mp4",
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_xXSujeEDqwnX0V3JWW4qtcJ7kIGsANDV.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P43_v_start.png",
     "last_frame": null,
     "seconds": "4",
@@ -1320,7 +1320,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P56_v_start.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_iUdWtCg19EZvWifVuttZMajWDqoDIWAE.mp4",
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_WRIqw00Jw301o7KYg3hMvElkRj1Hz2km.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P56_v_start.png",
     "last_frame": null,
     "seconds": "6",
@@ -1339,7 +1339,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P57_v_start.png"
       }
     ],
-    "video_url": null,
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_Fl0I40faoWc26OSw6UPHwFM4BpTYICKa.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P57_v_start.png",
     "last_frame": null,
     "seconds": "8",
