@@ -1117,5 +1117,138 @@
     "video_prompt": "Painterly animated scene in an open-plan office, late-afternoon golden light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nThe heavy-set bald man in a grey waistcoat, standing beside the desk with a confident smile, drops his tall pile of beige folders on top of the other piles with a dull thump; the pile settles. The man in the navy overshirt and coral scarf, seated at the desk, looks up at him, tired. The tiny folded paper figure on his left shoulder stays exactly where it is. A single dull thump.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P28-v",
+    "vertical_of": "P28",
+    "aspect_ratio": "9:16",
+    "title": "Tout l'open space se tourne (9:16)",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P28_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P28_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P30-v",
+    "vertical_of": "P30",
+    "aspect_ratio": "9:16",
+    "title": "Le couloir de la maison du père, le soir (9:16)",
+    "anim_prompt": "Painterly animated scene in a warm hallway at evening, lamplight, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nIn the foreground, the man in the coral scarf angrily pulls on his charcoal wool coat: his second arm goes into the sleeve with a sharp jerk and he tugs the collar straight, jaw tight, eyes down. In the background, under the arch, the grey-haired man with a moustache in a moss-green sweater stands still, arms hanging, watching him in silence. The rustle of heavy wool.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P30_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P30_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Painterly animated scene in a warm hallway at evening, lamplight, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nIn the foreground, the man in the coral scarf angrily pulls on his charcoal wool coat: his second arm goes into the sleeve with a sharp jerk and he tugs the collar straight, jaw tight, eyes down. In the background, under the arch, the grey-haired man with a moustache in a moss-green sweater stands still, arms hanging, watching him in silence. The rustle of heavy wool.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P34-v",
+    "vertical_of": "P34",
+    "aspect_ratio": "9:16",
+    "title": "Le père s'approche (9:16)",
+    "anim_prompt": "Painterly animated scene in a warm hallway at evening, lamplight, thick visible gouache and oil brushstrokes, exactly like the first and last frames. The camera stays completely still. One continuous take with no cuts.\n\nThe grey-haired man with a moustache in a moss-green sweater takes one small step toward the man in the charcoal coat and coral scarf, his arms opening, unsure. The younger man hesitates for a second, then they hug, a little clumsily: the father's arms close around his back, the son's chin rests on his father's shoulder, eyes closed, one hand gripping the green sweater, until it matches the last frame. They stay still in the hug. No sound but the rustle of wool.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P34_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P34_v_start.png",
+    "last_frame": null,
+    "seconds": "6",
+    "video_prompt": "Painterly animated scene in a warm hallway at evening, lamplight, thick visible gouache and oil brushstrokes, exactly like the first and last frames. The camera stays completely still. One continuous take with no cuts.\n\nThe grey-haired man with a moustache in a moss-green sweater takes one small step toward the man in the charcoal coat and coral scarf, his arms opening, unsure. The younger man hesitates for a second, then they hug, a little clumsily: the father's arms close around his back, the son's chin rests on his father's shoulder, eyes closed, one hand gripping the green sweater, until it matches the last frame. They stay still in the hug. No sound but the rustle of wool.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P35-v",
+    "vertical_of": "P35",
+    "aspect_ratio": "9:16",
+    "title": "Une salle de cérémonie (9:16)",
+    "anim_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nThe man in a navy suit walks slowly down the aisle toward the wooden lectern, his back to us, a few calm steps.\nOn the left, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling; she slowly strokes the little girl's back once. The little girl rests her cheek against her mother's chest, eyes half closed.\nThe guests stay seated and still. Soft dust in the window light. The father's portrait on the easel does not move.\nSound: a soft cough in the room, footsteps on the wooden floor, no music, no voices.\n\nNegatif prompt : camera cut, change of angle, sudden zoom, camera shake, sudden jump, extra hands, extra fingers, malformed hands, extra people, people appearing or disappearing, duplicated objects, objects appearing or disappearing, text, letters, subtitles, logo, photorealistic rendering, smooth 3D look, background music, dialogue audio, smiling, laughing, happy faces, the woman looking up, the little girl looking up, guests turning around, the portrait moving, the man turning to face the camera",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P35_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P35_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nThe man in a navy suit walks slowly down the aisle toward the wooden lectern, his back to us, a few calm steps.\nOn the left, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling; she slowly strokes the little girl's back once. The little girl rests her cheek against her mother's chest, eyes half closed.\nThe guests stay seated and still. Soft dust in the window light. The father's portrait on the easel does not move.\nSound: a soft cough in the room, footsteps on the wooden floor, no music, no voices.\n\nNegatif prompt : camera cut, change of angle, sudden zoom, camera shake, sudden jump, extra hands, extra fingers, malformed hands, extra people, people appearing or disappearing, duplicated objects, objects appearing or disappearing, text, letters, subtitles, logo, photorealistic rendering, smooth 3D look, background music, dialogue audio, smiling, laughing, happy faces, the woman looking up, the little girl looking up, guests turning around, the portrait moving, the man turning to face the camera\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P41-v",
+    "vertical_of": "P41",
+    "aspect_ratio": "9:16",
+    "title": "Hugo parle lui-même (9:16)",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P41_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P41_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P56-v",
+    "vertical_of": "P56",
+    "aspect_ratio": "9:16",
+    "title": "Hugo s'assoit à côté d'elle (9:16)",
+    "anim_prompt": "Painterly animated scene in a child's bedroom at night, warm lamplight, thick visible gouache and oil brushstrokes, exactly like the first and last frames. The camera stays completely still. One continuous take with no cuts.\n\nThe man in a navy overshirt over a cream t-shirt sits down slowly on the edge of the checked coral and cream quilt, right next to the little girl with dark curls in coral pyjamas, and lowers his head toward her, his mouth hidden by her curls as he speaks softly. She keeps looking up at him. The tiny paper figure on her shoulder stays still. The lamp and the room never move. The soft creak of the bed.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P56_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P56_v_start.png",
+    "last_frame": null,
+    "seconds": "6",
+    "video_prompt": "Painterly animated scene in a child's bedroom at night, warm lamplight, thick visible gouache and oil brushstrokes, exactly like the first and last frames. The camera stays completely still. One continuous take with no cuts.\n\nThe man in a navy overshirt over a cream t-shirt sits down slowly on the edge of the checked coral and cream quilt, right next to the little girl with dark curls in coral pyjamas, and lowers his head toward her, his mouth hidden by her curls as he speaks softly. She keeps looking up at him. The tiny paper figure on her shoulder stays still. The lamp and the room never move. The soft creak of the bed.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P57-v",
+    "vertical_of": "P57",
+    "aspect_ratio": "9:16",
+    "title": "Lou se blottit contre lui (9:16)",
+    "anim_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P57_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P57_v_start.png",
+    "last_frame": null,
+    "seconds": "8",
+    "video_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
   }
 ]
