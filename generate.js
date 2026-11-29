@@ -85,7 +85,9 @@ async function generateVideoWithRetry(shot) {
         mode: 'keyframe', size: '720P'
     };
     if (shot.last_frame) body.last_frame = shot.last_frame;
-    console.log(`   ${body.seconds} s · ${body.last_frame ? 'image de début → image de fin' : 'image de début seule'}`);
+    // Version verticale (« P02-v ») : l'app indique aspect_ratio '9:16'. Sans ce champ, rien ne change.
+    if (/^(21:9|16:9|4:3|1:1|3:4|9:16)$/.test(String(shot.aspect_ratio || ''))) body.aspect_ratio = shot.aspect_ratio;
+    console.log(`   ${body.seconds} s · ${body.last_frame ? 'image de début → image de fin' : 'image de début seule'}${body.aspect_ratio ? ' · ' + body.aspect_ratio : ''}`);
 
     // Augmentation à 15 essais avec attente progressive pour contrer la file d'attente
     for (let attempt = 1; attempt <= 15; attempt++) {
