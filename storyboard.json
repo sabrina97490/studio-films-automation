@@ -223,6 +223,23 @@
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
   {
+    "ident": "P11V",
+    "title": "Hugo, rouge, plaque la main sur son épaule",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P11V_0.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P11V_0.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
     "ident": "P12",
     "title": "Le soir, sa chambre",
     "anim_prompt": "Painterly animated scene in a child's bedroom at night, a single warm bedside lamp, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nThe sulking boy in the coral cable-knit sweater sits on the edge of his bed. He opens his fingers and the tiny folded paper figure (cream paper, no face) drops straight down into the wicker wastebasket below and disappears inside it. Then, with his other hand, he switches off the bedside lamp: the warm light goes out and the room falls into deep blue night shade. A soft paper sound, then a small click of the lamp.",
