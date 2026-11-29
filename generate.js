@@ -186,7 +186,8 @@ async function generateVideoWithRetry(shot) {
 
 (async () => {
     let storyboard = JSON.parse(fs.readFileSync(STORYBOARD_FILE, 'utf8'));
-    const toGen = storyboard.filter(shot => shot.images && shot.images.length > 0 && !shot.video_url);
+    // skip_night : plan retiré de la nuit depuis l'app (« 🌙 Prévu cette nuit · Retirer »)
+    const toGen = storyboard.filter(shot => shot.images && shot.images.length > 0 && !shot.video_url && !shot.skip_night);
 
     if (toGen.length === 0) return console.log('✅ Tout est déjà généré.');
 
@@ -217,6 +218,7 @@ async function generateVideoWithRetry(shot) {
                 const fresh = latest.find(s => s.ident === queued.ident);
                 if (!fresh) { console.log(`\n⏭️ ${queued.ident} supprimé depuis l'app, ignoré.`); continue; }
                 if (fresh.video_url) { console.log(`\n⏭️ ${queued.ident} a déjà une vidéo, ignoré.`); continue; }
+                if (fresh.skip_night) { console.log(`\n⏭️ ${queued.ident} retiré de la nuit depuis l'app, ignoré.`); continue; }
                 if (!fresh.images || !fresh.images.length) { console.log(`\n⏭️ ${queued.ident} n'a plus d'image, ignoré.`); continue; }
                 shot = fresh;
             } catch (e) {
