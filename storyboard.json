@@ -1038,5 +1038,84 @@
     "video_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P07-v",
+    "vertical_of": "P07",
+    "aspect_ratio": "9:16",
+    "title": "Ses mains tremblent sur la feuille (9:16)",
+    "anim_prompt": "Painterly animated medium close-up in a classroom, morning light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nThe boy with messy chestnut-auburn hair in a coral cable-knit sweater stands in front of the green chalkboard, holding a sheet of paper at chest height. His eyes stay lowered on the paper. His fingers tighten on the edges and tremble very slightly; the sheet quivers. He swallows, his lips press tighter, his eyes blink once. He never raises the sheet, never speaks. The chalkboard behind stays blurred and still. A faint paper rustle.\n\nPrompt négatif :sheet raised, sheet covering the face, boy talking, boy crying, red cheeks, writing on the paper, big shaking.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P07_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P07_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Painterly animated medium close-up in a classroom, morning light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nThe boy with messy chestnut-auburn hair in a coral cable-knit sweater stands in front of the green chalkboard, holding a sheet of paper at chest height. His eyes stay lowered on the paper. His fingers tighten on the edges and tremble very slightly; the sheet quivers. He swallows, his lips press tighter, his eyes blink once. He never raises the sheet, never speaks. The chalkboard behind stays blurred and still. A faint paper rustle.\n\nPrompt négatif :sheet raised, sheet covering the face, boy talking, boy crying, red cheeks, writing on the paper, big shaking.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P11-v",
+    "vertical_of": "P11",
+    "aspect_ratio": "9:16",
+    "title": "Hugo, rouge, plaque la main sur son épaule (9:16)",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P11_v_start.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P11_v_end.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P11_v_start.png",
+    "last_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P11_v_end.png",
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nThe shot starts exactly on the first frame and moves with smooth, continuous motion to end exactly on the composition of the last frame. Keep characters, clothing, props and set identical between the two frames.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P17-v",
+    "vertical_of": "P17",
+    "aspect_ratio": "9:16",
+    "title": "Un café (9:16)",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P17_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P17_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P25-v",
+    "vertical_of": "P25",
+    "aspect_ratio": "9:16",
+    "title": "Le patron pose une pile de plus sur le bureau (9:16)",
+    "anim_prompt": "Painterly animated scene in an open-plan office, late-afternoon golden light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nThe heavy-set bald man in a grey waistcoat, standing beside the desk with a confident smile, drops his tall pile of beige folders on top of the other piles with a dull thump; the pile settles. The man in the navy overshirt and coral scarf, seated at the desk, looks up at him, tired. The tiny folded paper figure on his left shoulder stays exactly where it is. A single dull thump.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P25_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P25_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Painterly animated scene in an open-plan office, late-afternoon golden light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nThe heavy-set bald man in a grey waistcoat, standing beside the desk with a confident smile, drops his tall pile of beige folders on top of the other piles with a dull thump; the pile settles. The man in the navy overshirt and coral scarf, seated at the desk, looks up at him, tired. The tiny folded paper figure on his left shoulder stays exactly where it is. A single dull thump.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
   }
 ]
