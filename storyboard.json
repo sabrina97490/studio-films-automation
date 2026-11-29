@@ -452,8 +452,8 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P23c_0.png"
       }
     ],
-    "video_url": null,
-    "skip_night": true,
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_7t9gFFGhKJ7PmzEZJfoY24rXINqhKWnx.mp4",
+    "skip_night": false,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P23c_0.png",
     "last_frame": null,
     "seconds": "4",
@@ -1098,6 +1098,63 @@
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
   {
+    "ident": "P02-v",
+    "vertical_of": "P02",
+    "aspect_ratio": "9:16",
+    "title": "Hugo se retourne pour attraper ses chaussures (9:16)",
+    "anim_prompt": "Painterly animated scene in a child's bedroom, morning light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nIn the foreground on the right, an adult man's hand in a moss-green knitted sleeve slowly pulls back out of the open brown leather satchel lying on the bed, and leaves the frame to the right. We only ever see the hand, the wrist and the sleeve. In the background, the boy with messy chestnut-auburn hair in a coral cable-knit sweater stays bent over, picking up his sneakers near the chair, his back turned. He never sees the hand. The satchel stays still. A very soft rustle of paper.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P02_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P02_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Painterly animated scene in a child's bedroom, morning light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nIn the foreground on the right, an adult man's hand in a moss-green knitted sleeve slowly pulls back out of the open brown leather satchel lying on the bed, and leaves the frame to the right. We only ever see the hand, the wrist and the sleeve. In the background, the boy with messy chestnut-auburn hair in a coral cable-knit sweater stays bent over, picking up his sneakers near the chair, his back turned. He never sees the hand. The satchel stays still. A very soft rustle of paper.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P04-v",
+    "vertical_of": "P04",
+    "aspect_ratio": "9:16",
+    "title": "Hugo, intrigué, penche la tête (9:16)",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P04_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P04_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P06-v",
+    "vertical_of": "P06",
+    "aspect_ratio": "9:16",
+    "title": "La classe (9:16)",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P06_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P06_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
     "ident": "P07-v",
     "vertical_of": "P07",
     "aspect_ratio": "9:16",
@@ -1108,11 +1165,30 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P07_v_start.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_tx7hVBZBHEW8SAZxp3s6FzJIyBys4Aqs.mp4",
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_f9TcldDNplF0ui3wNFHxnbyTDRV65MAI.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P07_v_start.png",
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "Painterly animated insert in a classroom, morning light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nA boy's two small hands with coral knitted cuffs hold a completely blank sheet of paper at chest height. The fingers tighten on the edges and tremble very slightly, with fear; the sheet quivers a little. The hands never let go, the sheet stays blank. The green chalkboard behind stays blurred and still. A faint paper rustle.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P10-v",
+    "vertical_of": "P10",
+    "aspect_ratio": "9:16",
+    "title": "Toutes les têtes se tournent, rires étouffés, la maîtresse lève un sourcil (9:16)",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P10_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P10_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
@@ -1139,6 +1215,44 @@
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
   {
+    "ident": "P13-v",
+    "vertical_of": "P13",
+    "aspect_ratio": "9:16",
+    "title": "Le matin (9:16)",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P13_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P13_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P14-v",
+    "vertical_of": "P14",
+    "aspect_ratio": "9:16",
+    "title": "Hugo le regarde, résigné (9:16)",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P14_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P14_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
     "ident": "P17-v",
     "vertical_of": "P17",
     "aspect_ratio": "9:16",
@@ -1149,8 +1263,65 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P17_v_start.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_c6cu4CDGSoHs93PInd1kSnSxEkG3ajdT.mp4",
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_CjCl6kbmvpVctcrzZyAD55c1go1D2YGu.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P17_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P18-v",
+    "vertical_of": "P18",
+    "aspect_ratio": "9:16",
+    "title": "Léa le regarde et attend qu'il parle (9:16)",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P18_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P18_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P21-v",
+    "vertical_of": "P21",
+    "aspect_ratio": "9:16",
+    "title": "Léa, les yeux ronds (9:16)",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P21_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P21_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P22-v",
+    "vertical_of": "P22",
+    "aspect_ratio": "9:16",
+    "title": "Hugo se cache le visage dans les mains (9:16)",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P22_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P22_v_start.png",
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
@@ -1168,11 +1339,30 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P23c_v_start.png"
       }
     ],
-    "video_url": null,
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_Sh84RHA1sZ2IapMIyUMGyXS34zrMGaQg.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P23c_v_start.png",
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "A newly married couple comes down the stone steps of a small town hall, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nHand in hand, they walk down one step together. The woman in the cream lace dress laughs, head slightly tilted back. The young man in the dark indigo suit turns his head toward her and smiles shyly. In his left buttonhole, the tiny folded paper figure stays perfectly still and the same size.\nCoral and cream rose petals keep falling slowly around them, thrown by blurred guests at the edges of the frame who raise their arms.\nSound: applause and cheerful voices, church bells far away.\n\nNegatif prompt : the paper figure moving, growing or falling, a real flower in the buttonhole, a face on the paper figure, guests' faces in focus, the couple running, kissing, veil, text on the building\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P24-v",
+    "vertical_of": "P24",
+    "aspect_ratio": "9:16",
+    "title": "L'open space (9:16)",
+    "anim_prompt": "Painterly animated scene in an open-plan office, golden sunset light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nThe man in a navy overshirt and coral scarf sits at his desk behind tall piles of beige folders, chin resting on his hand, staring at his computer screen, exhausted. He blinks slowly and lets out a small sigh; his shoulders drop a little. The tiny folded paper figure on his left shoulder stays perfectly still. Colleagues in the background type quietly. The monitor, the folders and the desk never move. Soft office hum.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P24_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P24_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Painterly animated scene in an open-plan office, golden sunset light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nThe man in a navy overshirt and coral scarf sits at his desk behind tall piles of beige folders, chin resting on his hand, staring at his computer screen, exhausted. He blinks slowly and lets out a small sigh; his shoulders drop a little. The tiny folded paper figure on his left shoulder stays perfectly still. Colleagues in the background type quietly. The monitor, the folders and the desk never move. Soft office hum.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
@@ -1187,11 +1377,30 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P25_v_start.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_Ua8yjguJWXlTqc9OYvemkXsVXOp4gqb0.mp4",
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_uM8k4tO8xEJNu7MOqTyIubYQRH00GtXV.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P25_v_start.png",
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "Painterly animated scene in an open-plan office, late-afternoon golden light, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nThe heavy-set bald man in a grey waistcoat, standing beside the desk with a confident smile, drops his tall pile of beige folders on top of the other piles with a dull thump; the pile settles. The man in the navy overshirt and coral scarf, seated at the desk, looks up at him, tired. The tiny folded paper figure on his left shoulder stays exactly where it is. A single dull thump.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P26-v",
+    "vertical_of": "P26",
+    "aspect_ratio": "9:16",
+    "title": "Hugo ouvre la bouche pour dire oui (9:16)",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P26_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P26_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
@@ -1234,6 +1443,25 @@
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
   {
+    "ident": "P33-v",
+    "vertical_of": "P33",
+    "aspect_ratio": "9:16",
+    "title": "Hugo se fige et ferme les yeux (9:16)",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P33_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P33_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
     "ident": "P34-v",
     "vertical_of": "P34",
     "aspect_ratio": "9:16",
@@ -1272,6 +1500,63 @@
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
   {
+    "ident": "P36-v",
+    "vertical_of": "P36",
+    "aspect_ratio": "9:16",
+    "title": "Ses mains déplient une feuille de discours (9:16)",
+    "anim_prompt": "Painterly animated insert at a wooden lectern, soft lavender daylight, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nA man's two hands with navy suit cuffs and cream shirt cuffs unfold a sheet of paper folded in four, flatten it on the slanted top of the lectern and hold its edges. The fingers tremble very slightly. The sheet stays completely blank. The room behind stays blurred and still. A soft paper rustle.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P36_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P36_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Painterly animated insert at a wooden lectern, soft lavender daylight, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nA man's two hands with navy suit cuffs and cream shirt cuffs unfold a sheet of paper folded in four, flatten it on the slanted top of the lectern and hold its edges. The fingers tremble very slightly. The sheet stays completely blank. The room behind stays blurred and still. A soft paper rustle.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P37-v",
+    "vertical_of": "P37",
+    "aspect_ratio": "9:16",
+    "title": "Tous les regards sont sur lui (9:16)",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P37_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P37_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P39-v",
+    "vertical_of": "P39",
+    "aspect_ratio": "9:16",
+    "title": "L'index de Hugo se pose doucement sur le papier : « chut » (9:16)",
+    "anim_prompt": "Painted extreme close-up, locked-off camera, no zoom, no camera movement, exactly like the first and last frames. Thick gouache and oil brushstrokes, the painting style never changes.\n\nOn the navy suit shoulder, the tiny folded paper figure (cream notebook paper with pale-blue lines, no face) leans toward the man's ear. His right index finger, coming from the top right, descends very slowly and gently, and its tip comes to rest on top of the figure's head, softly, like a \"shh\". The figure stops leaning and stands still under the finger, until it matches the last frame. The shoulder, the ear and the background never move. Complete silence.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P39_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P39_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Painted extreme close-up, locked-off camera, no zoom, no camera movement, exactly like the first and last frames. Thick gouache and oil brushstrokes, the painting style never changes.\n\nOn the navy suit shoulder, the tiny folded paper figure (cream notebook paper with pale-blue lines, no face) leans toward the man's ear. His right index finger, coming from the top right, descends very slowly and gently, and its tip comes to rest on top of the figure's head, softly, like a \"shh\". The figure stops leaning and stands still under the finger, until it matches the last frame. The shoulder, the ear and the background never move. Complete silence.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
     "ident": "P41-v",
     "vertical_of": "P41",
     "aspect_ratio": "9:16",
@@ -1291,6 +1576,25 @@
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
   {
+    "ident": "P42-v",
+    "vertical_of": "P42",
+    "aspect_ratio": "9:16",
+    "title": "Léa hoche la tête (9:16)",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P42_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P42_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
     "ident": "P43-v",
     "vertical_of": "P43",
     "aspect_ratio": "9:16",
@@ -1301,11 +1605,87 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P43_v_start.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_xXSujeEDqwnX0V3JWW4qtcJ7kIGsANDV.mp4",
+    "video_url": null,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P43_v_start.png",
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nIn the foreground, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling; she slowly strokes the girl's back once. The little girl nestles her cheek against her mother's chest and closes her eyes.\nFar away at the lectern, the man in a navy suit speaks gently, hands on the lectern. The guests stay seated and still. The father's portrait on the easel does not move. Soft dust in the window light.\nSound: a quiet room tone, no music, no audible words.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P47-v",
+    "vertical_of": "P47",
+    "aspect_ratio": "9:16",
+    "title": "Lou (7 ans, pyjama corail) est assise au bord du lit et pleure en silence (9:16)",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P47_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P47_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P48-v",
+    "vertical_of": "P48",
+    "aspect_ratio": "9:16",
+    "title": "Hugo (44 ans) à la porte (9:16)",
+    "anim_prompt": "Close-up of the man with wavy chestnut-auburn hair in a navy overshirt over a cream t-shirt, standing in the doorway of his daughter's bedroom at dusk, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera.\nHe keeps looking down at his little daughter sitting on her bed below him, head slightly tilted down. He breathes slowly; a soft, moved half-smile appears very slowly. His hand stays on the door frame. His eyes never look up.\nSound: a quiet evening room tone, no music, no voices.\n\nNegatif prompt : camera cut, change of angle, sudden zoom, camera shake, sudden jump, extra hands, extra fingers, malformed hands, extra people, people appearing or disappearing, duplicated objects, objects appearing or disappearing, text, letters, subtitles, logo, photorealistic rendering, smooth 3D look, background music, dialogue audio, looking up, looking at the camera, wide smile, teeth, head turning away, walking into the room, hand leaving the door frame",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P48_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P48_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Close-up of the man with wavy chestnut-auburn hair in a navy overshirt over a cream t-shirt, standing in the doorway of his daughter's bedroom at dusk, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera.\nHe keeps looking down at his little daughter sitting on her bed below him, head slightly tilted down. He breathes slowly; a soft, moved half-smile appears very slowly. His hand stays on the door frame. His eyes never look up.\nSound: a quiet evening room tone, no music, no voices.\n\nNegatif prompt : camera cut, change of angle, sudden zoom, camera shake, sudden jump, extra hands, extra fingers, malformed hands, extra people, people appearing or disappearing, duplicated objects, objects appearing or disappearing, text, letters, subtitles, logo, photorealistic rendering, smooth 3D look, background music, dialogue audio, looking up, looking at the camera, wide smile, teeth, head turning away, walking into the room, hand leaving the door frame\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P52-v",
+    "vertical_of": "P52",
+    "aspect_ratio": "9:16",
+    "title": "Lou regarde son épaule, surprise (9:16)",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P52_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P52_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P55-v",
+    "vertical_of": "P55",
+    "aspect_ratio": "9:16",
+    "title": "Lou, gênée, lève les yeux vers son père (9:16)",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P55_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P55_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
@@ -1339,7 +1719,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P57_v_start.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_Fl0I40faoWc26OSw6UPHwFM4BpTYICKa.mp4",
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_pUpvLaY3uaz7txYtx9GyTzVY3ftYnSnE.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P57_v_start.png",
     "last_frame": null,
     "seconds": "8",
