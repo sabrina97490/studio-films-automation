@@ -785,7 +785,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P43_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_ifpZ4RjY5KKl2A7ED43FSRoZu43HbtrC.mp4",
+    "video_url": null,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P43_0.png",
     "last_frame": null,
     "seconds": "4",
@@ -1129,7 +1129,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P28_v_start.png"
       }
     ],
-    "video_url": null,
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_ve3gigFVrDHcvbtRlW5n02v8qiWbvMqm.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P28_v_start.png",
     "last_frame": null,
     "seconds": "4",
@@ -1167,7 +1167,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P34_v_start.png"
       }
     ],
-    "video_url": null,
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_QAwFtWes6rQmlMG4y6ao3OmKAu6PgrHg.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P34_v_start.png",
     "last_frame": null,
     "seconds": "6",
@@ -1205,11 +1205,30 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P41_v_start.png"
       }
     ],
-    "video_url": null,
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_K6WVRo62oKIUbAw9Y0nsKsqAOXOrsI63.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P41_v_start.png",
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P43-v",
+    "vertical_of": "P43",
+    "aspect_ratio": "9:16",
+    "title": "Hugo continue de parler, mais on n'entend plus les mots (9:16)",
+    "anim_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nAt the far lectern, the man in a navy suit and coral tie, clean-shaven, speaks gently, hands resting on the lectern, a small nod, eyes lowered toward his notes.\nOn the left, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling. The little girl rests her cheek against her mother's chest, eyes half closed.\nThe guests stay seated and still, listening. Soft dust in the window light. The father's portrait on the easel does not move.\nSound: a quiet room tone, no music, no audible words.\n\nNegatif prompt : camera cut, change of angle, sudden zoom, camera shake, sudden jump, extra hands, extra fingers, malformed hands, extra people, people appearing or disappearing, duplicated objects, objects appearing or disappearing, text, letters, subtitles, logo, photorealistic rendering, smooth 3D look, background music, dialogue audio, smiling, laughing, happy faces, moustache on the speaker, the speaker leaving the lectern, guests turning around, the portrait moving, audible speech",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P43_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P43_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "A quiet funeral ceremony in a sunlit room, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera, very slow push-in.\nAt the far lectern, the man in a navy suit and coral tie, clean-shaven, speaks gently, hands resting on the lectern, a small nod, eyes lowered toward his notes.\nOn the left, the woman with curly auburn hair in a blue knitted sweater holds the little girl in a purple dress on her lap. The woman stays sad and still, eyes lowered, never smiling. The little girl rests her cheek against her mother's chest, eyes half closed.\nThe guests stay seated and still, listening. Soft dust in the window light. The father's portrait on the easel does not move.\nSound: a quiet room tone, no music, no audible words.\n\nNegatif prompt : camera cut, change of angle, sudden zoom, camera shake, sudden jump, extra hands, extra fingers, malformed hands, extra people, people appearing or disappearing, duplicated objects, objects appearing or disappearing, text, letters, subtitles, logo, photorealistic rendering, smooth 3D look, background music, dialogue audio, smiling, laughing, happy faces, moustache on the speaker, the speaker leaving the lectern, guests turning around, the portrait moving, audible speech\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
