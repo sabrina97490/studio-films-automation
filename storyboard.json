@@ -9,7 +9,7 @@
       }
     ],
     "video_url": null,
-    "skip_night": false,
+    "skip_night": true,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P01_0.png",
     "last_frame": null,
     "seconds": "4",
@@ -27,7 +27,7 @@
       }
     ],
     "video_url": null,
-    "skip_night": false,
+    "skip_night": true,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P02_0.png",
     "last_frame": null,
     "seconds": "4",
@@ -45,7 +45,7 @@
       }
     ],
     "video_url": null,
-    "skip_night": false,
+    "skip_night": true,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P03_0.png",
     "last_frame": null,
     "seconds": "4",
@@ -63,7 +63,7 @@
       }
     ],
     "video_url": null,
-    "skip_night": false,
+    "skip_night": true,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P04_0.png",
     "last_frame": null,
     "seconds": "6",
@@ -81,7 +81,7 @@
       }
     ],
     "video_url": null,
-    "skip_night": false,
+    "skip_night": true,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P05_0.png",
     "last_frame": null,
     "seconds": "6",
@@ -99,7 +99,7 @@
       }
     ],
     "video_url": null,
-    "skip_night": false,
+    "skip_night": true,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P06_0.png",
     "last_frame": null,
     "seconds": "4",
@@ -117,7 +117,7 @@
       }
     ],
     "video_url": null,
-    "skip_night": false,
+    "skip_night": true,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P07_0.png",
     "last_frame": null,
     "seconds": "6",
@@ -135,7 +135,7 @@
       }
     ],
     "video_url": null,
-    "skip_night": false,
+    "skip_night": true,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P08_0.png",
     "last_frame": null,
     "seconds": "4",
@@ -153,7 +153,7 @@
       }
     ],
     "video_url": null,
-    "skip_night": false,
+    "skip_night": true,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P09_0.png",
     "last_frame": null,
     "seconds": "4",
@@ -171,7 +171,7 @@
       }
     ],
     "video_url": null,
-    "skip_night": false,
+    "skip_night": true,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P10_0.png",
     "last_frame": null,
     "seconds": "4",
@@ -189,7 +189,7 @@
       }
     ],
     "video_url": null,
-    "skip_night": false,
+    "skip_night": true,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P11_0.png",
     "last_frame": null,
     "seconds": "4",
@@ -207,7 +207,7 @@
       }
     ],
     "video_url": null,
-    "skip_night": false,
+    "skip_night": true,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P12_0.png",
     "last_frame": null,
     "seconds": "4",
@@ -225,7 +225,7 @@
       }
     ],
     "video_url": null,
-    "skip_night": false,
+    "skip_night": true,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P13_0.png",
     "last_frame": null,
     "seconds": "6",
@@ -243,7 +243,7 @@
       }
     ],
     "video_url": null,
-    "skip_night": false,
+    "skip_night": true,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P14_0.png",
     "last_frame": null,
     "seconds": "6",
@@ -261,7 +261,7 @@
       }
     ],
     "video_url": null,
-    "skip_night": false,
+    "skip_night": true,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P15_0.png",
     "last_frame": null,
     "seconds": "4",
@@ -279,7 +279,7 @@
       }
     ],
     "video_url": null,
-    "skip_night": false,
+    "skip_night": true,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P16_0.png",
     "last_frame": null,
     "seconds": "4",
@@ -297,7 +297,7 @@
       }
     ],
     "video_url": null,
-    "skip_night": false,
+    "skip_night": true,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P17_0.png",
     "last_frame": null,
     "seconds": "4",
@@ -318,7 +318,7 @@
       }
     ],
     "video_url": null,
-    "skip_night": false,
+    "skip_night": true,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P18_0.png",
     "last_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P18_1.png",
     "seconds": "6",
@@ -336,7 +336,7 @@
       }
     ],
     "video_url": null,
-    "skip_night": false,
+    "skip_night": true,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P19_0.png",
     "last_frame": null,
     "seconds": "4",
