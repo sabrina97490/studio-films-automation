@@ -1614,6 +1614,25 @@
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
   {
+    "ident": "P45-v",
+    "vertical_of": "P45",
+    "aspect_ratio": "9:16",
+    "title": "Le soir, chez lui (9:16)",
+    "anim_prompt": "Painterly animated scene on a landing at evening, warm lamplight, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nThe man in a cream shirt with a loosened coral tie smooths the small flat sheet of notebook paper inside the open top drawer of the chest of drawers, carefully, almost tenderly, looking down at it. Then he slowly pushes the drawer closed with both hands. The child's door on the right stays closed. The soft wooden sound of the drawer closing.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P45_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P45_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Painterly animated scene on a landing at evening, warm lamplight, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nThe man in a cream shirt with a loosened coral tie smooths the small flat sheet of notebook paper inside the open top drawer of the chest of drawers, carefully, almost tenderly, looking down at it. Then he slowly pushes the drawer closed with both hands. The child's door on the right stays closed. The soft wooden sound of the drawer closing.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
     "ident": "P47-v",
     "vertical_of": "P47",
     "aspect_ratio": "9:16",
@@ -1648,6 +1667,44 @@
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "Close-up of the man with wavy chestnut-auburn hair in a navy overshirt over a cream t-shirt, standing in the doorway of his daughter's bedroom at dusk, painted in thick gouache and oil brushstrokes, indigo, lavender, coral and cream palette. Static camera.\nHe keeps looking down at his little daughter sitting on her bed below him, head slightly tilted down. He breathes slowly; a soft, moved half-smile appears very slowly. His hand stays on the door frame. His eyes never look up.\nSound: a quiet evening room tone, no music, no voices.\n\nNegatif prompt : camera cut, change of angle, sudden zoom, camera shake, sudden jump, extra hands, extra fingers, malformed hands, extra people, people appearing or disappearing, duplicated objects, objects appearing or disappearing, text, letters, subtitles, logo, photorealistic rendering, smooth 3D look, background music, dialogue audio, looking up, looking at the camera, wide smile, teeth, head turning away, walking into the room, hand leaving the door frame\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P49-v",
+    "vertical_of": "P49",
+    "aspect_ratio": "9:16",
+    "title": "Le tiroir de la commode s'ouvre : la feuille dépliée (9:16)",
+    "anim_prompt": "Painterly animated insert, seen from above at an angle, warm lamplight, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nA man's hand in a navy overshirt cuff, holding the brass handle, slowly pushes the open top drawer closed. The small flat sheet of old cream notebook paper lying on the folded linen inside slides out of view as the drawer closes. The paper itself never moves inside the drawer. The soft wooden sound of the drawer.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P49_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P49_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Painterly animated insert, seen from above at an angle, warm lamplight, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nA man's hand in a navy overshirt cuff, holding the brass handle, slowly pushes the open top drawer closed. The small flat sheet of old cream notebook paper lying on the folded linen inside slides out of view as the drawer closes. The paper itself never moves inside the drawer. The soft wooden sound of the drawer.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
+    "project_name": "Et si - Episode 6 (Souffleur)"
+  },
+  {
+    "ident": "P50-v",
+    "vertical_of": "P50",
+    "aspect_ratio": "9:16",
+    "title": "Hugo replie la feuille avec soin (9:16)",
+    "anim_prompt": "Painterly animated insert, warm lamplight, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nTwo adult hands with navy cuffs carefully fold the small sheet of old cream notebook paper. The small round head is already folded; now the fingers fold the arms, then the body, crease by crease, gently and precisely, and the little paper figure takes shape. Pale-blue lines and the pink margin line stay visible. No face is ever drawn. Soft paper rustles.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P50_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Episode_6_Souffleur/P50_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Painterly animated insert, warm lamplight, thick visible gouache and oil brushstrokes. The camera stays completely still. One continuous take with no cuts.\n\nTwo adult hands with navy cuffs carefully fold the small sheet of old cream notebook paper. The small round head is already folded; now the fingers fold the arms, then the body, crease by crease, gently and precisely, and the little paper figure takes shape. Pale-blue lines and the pink margin line stay visible. No face is ever drawn. Soft paper rustles.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "c277da9f-487c-4e96-b061-4d8bf48e5c7f",
     "project_name": "Et si - Episode 6 (Souffleur)"
   },
