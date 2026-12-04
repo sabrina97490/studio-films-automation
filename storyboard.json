@@ -5,12 +5,12 @@
     "anim_prompt": "Static camera, the framing stays unchanged. Early morning on the river: soft mist drifts slowly across the blue-silver water and thins out, small ripples lap against the empty flat mossy rock, and the oak leaves on the left stir in a light breeze. Pale golden light grows slowly behind the cliffs. Nobody appears. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river lapping against the rock, a few dawn birds, light breeze. Music: none. Dialogue: none.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P01_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P01_0.png"
       }
     ],
     "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P01_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P01_0.png",
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "Static camera, the framing stays unchanged. Early morning on the river: soft mist drifts slowly across the blue-silver water and thins out, small ripples lap against the empty flat mossy rock, and the oak leaves on the left stir in a light breeze. Pale golden light grows slowly behind the cliffs. Nobody appears. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river lapping against the rock, a few dawn birds, light breeze. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
@@ -23,12 +23,12 @@
     "anim_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. At dawn, the man walks slowly in from the left along the river bank and stops, looking at the woman sitting on the flat rock. She slowly turns her head toward him. Mist drifts on the water, the light is soft and pale gold. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: footsteps on grass, calm river, dawn birds. Music: none. Dialogue: none.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P02_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P02_0.png"
       }
     ],
     "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P02_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P02_0.png",
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. At dawn, the man walks slowly in from the left along the river bank and stops, looking at the woman sitting on the flat rock. She slowly turns her head toward him. Mist drifts on the water, the light is soft and pale gold. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: footsteps on grass, calm river, dawn birds. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
@@ -41,12 +41,12 @@
     "anim_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. Bright clear midday light. The man sits on the edge of the flat rock at a small distance from the woman, his helmet resting on the stone beside him. They talk quietly; he smiles and she laughs softly, turning her face toward him. The river sparkles in the sun. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, birdsong, distant insects. Music: none. Dialogue: none.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P03_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P03_0.png"
       }
     ],
     "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P03_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P03_0.png",
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. Bright clear midday light. The man sits on the edge of the flat rock at a small distance from the woman, his helmet resting on the stone beside him. They talk quietly; he smiles and she laughs softly, turning her face toward him. The river sparkles in the sun. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, birdsong, distant insects. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
@@ -59,12 +59,12 @@
     "anim_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. At dusk, the man and the woman sit side by side on the flat rock, turned toward each other. She leans slightly closer to him and they hold each other's gaze in silence. The pink and gold sky glows on the water, the river flows slowly. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, evening crickets, light breeze. Music: none. Dialogue: none.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P04_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P04_0.png"
       }
     ],
     "video_url": null,
     "skip_night": true,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P04_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P04_0.png",
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. At dusk, the man and the woman sit side by side on the flat rock, turned toward each other. She leans slightly closer to him and they hold each other's gaze in silence. The pink and gold sky glows on the water, the river flows slowly. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, evening crickets, light breeze. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
@@ -77,12 +77,12 @@
     "anim_prompt": "Static camera. The greyhound lies on the river bank, head resting on its front paws. It slowly raises its eyes toward the right of the frame, its ears twitch once, then it sighs and settles its head back down, still watching. The grass moves softly in the evening breeze. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft dog sigh, calm river, evening crickets. Music: none. Dialogue: none.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P05_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P05_0.png"
       }
     ],
     "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P05_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P05_0.png",
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "Static camera. The greyhound lies on the river bank, head resting on its front paws. It slowly raises its eyes toward the right of the frame, its ears twitch once, then it sighs and settles its head back down, still watching. The grass moves softly in the evening breeze. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft dog sigh, calm river, evening crickets. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
@@ -95,12 +95,12 @@
     "anim_prompt": "Static camera, profile medium shot. The man, kneeling on one knee on the flat rock, holds the woman's hand gently in both of his and looks up into her eyes. After a short breath, he says softly and seriously, in French: \"Deviens ma femme.\" She stays still, listening, her lips closed. The red cloak lies on the stone, the river glows pink and gold behind them. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze, faint chain-mail rustle. Music: none. Dialogue: the man says in French, softly: \"Deviens ma femme.\"",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P06_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P06_0.png"
       }
     ],
     "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P06_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P06_0.png",
     "last_frame": null,
     "seconds": "6",
     "video_prompt": "Static camera, profile medium shot. The man, kneeling on one knee on the flat rock, holds the woman's hand gently in both of his and looks up into her eyes. After a short breath, he says softly and seriously, in French: \"Deviens ma femme.\" She stays still, listening, her lips closed. The red cloak lies on the stone, the river glows pink and gold behind them. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze, faint chain-mail rustle. Music: none. Dialogue: the man says in French, softly: \"Deviens ma femme.\"\nKeep characters, clothing and set consistent with the first frame.",
@@ -113,12 +113,12 @@
     "anim_prompt": "Static camera, close-up. The woman smiles tenderly, then her smile slowly fades and her eyes become grave and serious. She speaks softly but firmly, in French: \"J'accepte.\" A short pause, then: \"Mais écoute bien.\" Her copper hair moves slightly in the breeze, the river glows behind her. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze. Music: none. Dialogue: the woman says in French: \"J'accepte. Mais écoute bien.\"",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P07_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P07_0.png"
       }
     ],
     "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P07_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P07_0.png",
     "last_frame": null,
     "seconds": "6",
     "video_prompt": "Static camera, close-up. The woman smiles tenderly, then her smile slowly fades and her eyes become grave and serious. She speaks softly but firmly, in French: \"J'accepte.\" A short pause, then: \"Mais écoute bien.\" Her copper hair moves slightly in the breeze, the river glows behind her. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze. Music: none. Dialogue: the woman says in French: \"J'accepte. Mais écoute bien.\"\nKeep characters, clothing and set consistent with the first frame.",
@@ -131,12 +131,12 @@
     "anim_prompt": "Low-angle wide shot. The woman, standing on the flat rock, raises her right arm slowly and points up at the bare top of the sandstone cliff. The camera tilts up very slowly along her arm toward the summit, where only rock, grass and a few trees stand against the pink and gold sky. Her hair and gown move in the wind. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: wind on the cliff, calm river below. Music: none. Dialogue: none.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P08_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P08_0.png"
       }
     ],
     "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P08_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P08_0.png",
     "last_frame": null,
     "seconds": "6",
     "video_prompt": "Low-angle wide shot. The woman, standing on the flat rock, raises her right arm slowly and points up at the bare top of the sandstone cliff. The camera tilts up very slowly along her arm toward the summit, where only rock, grass and a few trees stand against the pink and gold sky. Her hair and gown move in the wind. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: wind on the cliff, calm river below. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
@@ -149,12 +149,12 @@
     "anim_prompt": "Static camera, close-up. The man listens in silence, looking up toward the right of the frame, grave and attentive, his lips closed. He blinks slowly once and swallows, moved. A light breeze stirs his hair and the fur of his collar. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze. Music: none. Dialogue: none.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P09_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P09_0.png"
       }
     ],
     "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P09_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P09_0.png",
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "Static camera, close-up. The man listens in silence, looking up toward the right of the frame, grave and attentive, his lips closed. He blinks slowly once and swallows, moved. A light breeze stirs his hair and the fur of his collar. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
@@ -167,12 +167,12 @@
     "anim_prompt": "Static camera, close-up. The woman looks straight into the camera with a grave, intense gaze. She says slowly, in a low voice, in French: \"Personne ne me verra.\" A short pause, then, almost in a whisper: \"Personne.\" The wind lifts a few strands of her copper hair. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: wind, calm river. Music: none. Dialogue: the woman says in French, low and slow: \"Personne ne me verra. Personne.\"",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P10_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P10_0.png"
       }
     ],
     "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P10_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P10_0.png",
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "Static camera, close-up. The woman looks straight into the camera with a grave, intense gaze. She says slowly, in a low voice, in French: \"Personne ne me verra.\" A short pause, then, almost in a whisper: \"Personne.\" The wind lifts a few strands of her copper hair. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: wind, calm river. Music: none. Dialogue: the woman says in French, low and slow: \"Personne ne me verra. Personne.\"\nKeep characters, clothing and set consistent with the first frame.",
@@ -185,12 +185,12 @@
     "anim_prompt": "Static camera, close-up. The man frowns very slightly, puzzled and tender, and asks gently, in French: \"Pourquoi le samedi ?\" Then he waits for the answer, his eyes searching hers off-screen on the right. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze. Music: none. Dialogue: the man asks gently in French: \"Pourquoi le samedi ?\"",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P11_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P11_0.png"
       }
     ],
     "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P11_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P11_0.png",
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "Static camera, close-up. The man frowns very slightly, puzzled and tender, and asks gently, in French: \"Pourquoi le samedi ?\" Then he waits for the answer, his eyes searching hers off-screen on the right. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze. Music: none. Dialogue: the man asks gently in French: \"Pourquoi le samedi ?\"\nKeep characters, clothing and set consistent with the first frame.",
@@ -203,12 +203,12 @@
     "anim_prompt": "Static camera, medium close-up of two faces. The woman keeps her index finger gently on the man's lips and slowly shakes her head once, with a faint secret smile. He looks up at her in silence and does not move. Neither of them speaks. The river glows behind them. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: only the calm river. Music: none. Dialogue: none.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P12_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P12_0.png"
       }
     ],
     "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P12_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P12_0.png",
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "Static camera, medium close-up of two faces. The woman keeps her index finger gently on the man's lips and slowly shakes her head once, with a faint secret smile. He looks up at her in silence and does not move. Neither of them speaks. The river glows behind them. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: only the calm river. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
@@ -221,12 +221,12 @@
     "anim_prompt": "Static camera, close-up insert. The two clasped hands tighten gently around each other. A golden reflection from the river slowly slides across their fingers, glints, and passes. The bracer and the cream linen sleeve stay unchanged. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river lapping, a faint shimmering sound as the light passes. Music: none. Dialogue: none.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P13_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P13_0.png"
       }
     ],
     "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P13_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P13_0.png",
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "Static camera, close-up insert. The two clasped hands tighten gently around each other. A golden reflection from the river slowly slides across their fingers, glints, and passes. The bracer and the cream linen sleeve stay unchanged. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river lapping, a faint shimmering sound as the light passes. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
@@ -239,12 +239,12 @@
     "anim_prompt": "Static camera, close-up insert. The woman's slender fingers finish tying the fine shining golden thread around the man's left wrist, just above his leather bracer: she pulls the knot gently tight, the thread glints, and her fingers slowly withdraw. The thread stays on his wrist. Warm dusk light. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, a very soft shimmer when the knot is tied. Music: none. Dialogue: none.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P14_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P14_0.png"
       }
     ],
     "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P14_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P14_0.png",
     "last_frame": null,
     "seconds": "6",
     "video_prompt": "Static camera, close-up insert. The woman's slender fingers finish tying the fine shining golden thread around the man's left wrist, just above his leather bracer: she pulls the knot gently tight, the thread glints, and her fingers slowly withdraw. The thread stays on his wrist. Warm dusk light. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, a very soft shimmer when the knot is tied. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
@@ -257,15 +257,18 @@
     "anim_prompt": "Static camera, close-up insert from above. The man's left hand lies open, palm up. A small warm golden glow appears in the middle of his palm, grows brighter, and slowly takes shape into an ornate golden key, which settles in his palm with a soft halo of light. The golden thread glints on his wrist. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: a clear, magical chime as the key appears, calm river. Music: none. Dialogue: none.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P15_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P15_0.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P15_1.png"
       }
     ],
     "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P15_0.png",
-    "last_frame": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P15_0.png",
+    "last_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P15_1.png",
     "seconds": "4",
-    "video_prompt": "Static camera, close-up insert from above. The man's left hand lies open, palm up. A small warm golden glow appears in the middle of his palm, grows brighter, and slowly takes shape into an ornate golden key, which settles in his palm with a soft halo of light. The golden thread glints on his wrist. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: a clear, magical chime as the key appears, calm river. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
+    "video_prompt": "Static camera, close-up insert from above. The man's left hand lies open, palm up. A small warm golden glow appears in the middle of his palm, grows brighter, and slowly takes shape into an ornate golden key, which settles in his palm with a soft halo of light. The golden thread glints on his wrist. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: a clear, magical chime as the key appears, calm river. Music: none. Dialogue: none.\nThe shot starts exactly on the first frame and moves with smooth, continuous motion to end exactly on the composition of the last frame. Keep characters, clothing, props and set identical between the two frames.",
     "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
     "project_name": "Melusina et Sigfried - Ep02"
   },
@@ -275,12 +278,12 @@
     "anim_prompt": "Wide shot from behind, very slow push-in toward the cliff. The man and the woman stand side by side on the river bank, hand in hand, looking up at the bare top of the great sandstone cliff. Her hair and his red cloak move in the evening wind. The pink and gold sky slowly darkens, the river glows. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: evening wind, calm river, distant crickets. Music: none. Dialogue: none.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P16_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P16_0.png"
       }
     ],
     "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P16_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P16_0.png",
     "last_frame": null,
     "seconds": "6",
     "video_prompt": "Wide shot from behind, very slow push-in toward the cliff. The man and the woman stand side by side on the river bank, hand in hand, looking up at the bare top of the great sandstone cliff. Her hair and his red cloak move in the evening wind. The pink and gold sky slowly darkens, the river glows. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: evening wind, calm river, distant crickets. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
@@ -293,12 +296,12 @@
     "anim_prompt": "Static camera, close-up. The man looks down at the golden key he holds in his left hand at chest height. He turns it slowly once between his fingers; its soft glow flickers on his beard and face. His expression is grave and thoughtful. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, a faint metallic shimmer. Music: none. Dialogue: none.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P17_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P17_0.png"
       }
     ],
     "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P17_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P17_0.png",
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "Static camera, close-up. The man looks down at the golden key he holds in his left hand at chest height. He turns it slowly once between his fingers; its soft glow flickers on his beard and face. His expression is grave and thoughtful. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, a faint metallic shimmer. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
@@ -311,7 +314,7 @@
     "anim_prompt": "Static camera, extreme close-up. The fingers slowly close tight over the golden key; a thin ray of golden light escapes between the fingers, flares once, and fades. Then the closed hand stays perfectly still. The golden thread glints on the wrist. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: a soft final chime, calm river. Music: none. Dialogue: none.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P18_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P18_0.png"
       },
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P18_1.png"
@@ -319,7 +322,7 @@
     ],
     "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P18_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P18_0.png",
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "Static camera, extreme close-up. The fingers slowly close tight over the golden key; a thin ray of golden light escapes between the fingers, flares once, and fades. Then the closed hand stays perfectly still. The golden thread glints on the wrist. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: a soft final chime, calm river. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
