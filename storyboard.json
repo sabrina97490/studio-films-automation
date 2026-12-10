@@ -386,7 +386,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P20_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_1ymFIDYnzDuj60lmEVEcNmmcGlRvSd1m.mp4",
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_2sE9wlIMw4EBxYLXZuNZtNpXeovNxpAJ.mp4",
     "skip_night": false,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P20_0.png",
     "last_frame": null,
@@ -530,7 +530,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P28_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_YHvPT47BvnorExjSf5VK7VxO0MOIdzDW.mp4",
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_3bO9AxEK3JpCfisdDaiWZIszaozDP4dz.mp4",
     "skip_night": false,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P28_0.png",
     "last_frame": null,
@@ -701,6 +701,139 @@
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P04-v",
+    "vertical_of": "P04",
+    "aspect_ratio": "9:16",
+    "title": "Le géant immobile, en entier, au bout du pont (9:16)",
+    "anim_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P04_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P04_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P05-v",
+    "vertical_of": "P05",
+    "aspect_ratio": "9:16",
+    "title": "Elle crie de toute sa voix (9:16)",
+    "anim_prompt": "The camera stays completely still. One small, short camera jolt at the moment of the push, then stillness. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P05_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P05_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. One small, short camera jolt at the moment of the push, then stillness. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P07-v",
+    "vertical_of": "P07",
+    "aspect_ratio": "9:16",
+    "title": "La poussière retombe ; elle est surprise par sa propre voix (9:16)",
+    "anim_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P07_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P07_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P08-v",
+    "vertical_of": "P08",
+    "aspect_ratio": "9:16",
+    "title": "Elle reprend sa marche ; les blocs au premier plan, le creux dans la paroi (9:16)",
+    "anim_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P08_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P08_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P10-v",
+    "vertical_of": "P10",
+    "aspect_ratio": "9:16",
+    "title": "Elle s'est retournée, le visage levé vers le géant hors champ (9:16)",
+    "anim_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P10_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P10_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P12-v",
+    "vertical_of": "P12",
+    "aspect_ratio": "9:16",
+    "title": "Elle prend son souffle pour répondre (9:16)",
+    "anim_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P12_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P12_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P12b-v",
+    "vertical_of": "P12b",
+    "aspect_ratio": "9:16",
+    "title": "Ses lèvres s'ouvrent, rien ne sort (9:16)",
+    "anim_prompt": "Gros plan. Ses lèvres s'ouvrent, rien ne sort. Son : Un souffle, l'amorce d'un « n… » qui s'éteint.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P12b_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P12b_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Gros plan. Ses lèvres s'ouvrent, rien ne sort. Son : Un souffle, l'amorce d'un « n… » qui s'éteint.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
     "project_name": "Et si - Ep06 - Geant"
   }
