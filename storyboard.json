@@ -1,695 +1,650 @@
 [
   {
-    "ident": "P01",
-    "title": "La rive au matin",
-    "anim_prompt": "Static camera, the framing stays unchanged. Early morning on the river: soft mist drifts slowly across the blue-silver water and thins out, small ripples lap against the empty flat mossy rock, and the oak leaves on the left stir in a light breeze. Pale golden light grows slowly behind the cliffs. Nobody appears. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river lapping against the rock, a few dawn birds, light breeze. Music: none. Dialogue: none.",
+    "ident": "P00",
+    "title": "Intro de la série : le pont vide, la paroi au visage sculpté",
+    "anim_prompt": "Plan large. Intro de la série : le pont vide, la paroi au visage sculpté. Son : Intro de la série, vent.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P01_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P00_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_3kW5Q0J8g9G9Ip0OhOD3fYG248zN84hV.mp4",
+    "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P01_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P00_0.png",
     "last_frame": null,
-    "seconds": "4",
-    "video_prompt": "Static camera, the framing stays unchanged. Early morning on the river: soft mist drifts slowly across the blue-silver water and thins out, small ripples lap against the empty flat mossy rock, and the oak leaves on the left stir in a light breeze. Pale golden light grows slowly behind the cliffs. Nobody appears. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river lapping against the rock, a few dawn birds, light breeze. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "seconds": "5",
+    "video_prompt": "Plan large. Intro de la série : le pont vide, la paroi au visage sculpté. Son : Intro de la série, vent.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P01",
+    "title": "Élise, petite, avance sur le pont vers la paroi à droite",
+    "anim_prompt": "Wide painted landscape, the camera stays completely still. One continuous shot with no cuts.\n\nThe tiny woman in a coral cardigan walks slowly along the narrow stone bridge from left to right, a few steady steps. The mist drifts in the valley below and the clouds move slowly. The face carved in the cliff stays still.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: wind at altitude, faint footsteps on stone. Music: none. Dialogue: none.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P01_0.png"
+      }
+    ],
+    "video_url": null,
+    "skip_night": false,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P01_0.png",
+    "last_frame": null,
+    "seconds": "6",
+    "video_prompt": "Wide painted landscape, the camera stays completely still. One continuous shot with no cuts.\n\nThe tiny woman in a coral cardigan walks slowly along the narrow stone bridge from left to right, a few steady steps. The mist drifts in the valley below and the clouds move slowly. The face carved in the cliff stays still.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: wind at altitude, faint footsteps on stone. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
     "ident": "P02",
-    "title": "Aube : il revient, elle est là",
-    "anim_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. At dawn, the man walks slowly in from the left along the river bank and stops, looking at the woman sitting on the flat rock. She slowly turns her head toward him. Mist drifts on the water, the light is soft and pale gold. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: footsteps on grass, calm river, dawn birds. Music: none. Dialogue: none.",
+    "title": "La paroi se fend, le géant se détache et se redresse",
+    "anim_prompt": "The camera stays completely still, behind a small woman in a coral cardigan standing on a narrow stone bridge. One continuous shot with no cuts.\n\nAhead of her, the colossal face carved in the cliff stays calm, eyes closed. Cracks spread around its shoulders; slowly and heavily, the stone giant pulls itself out of the cliff, chest and arms coming free, rocks and dust falling into the chasm, until it stands at full height at the end of the bridge, blocking the way. The woman does not move.\n\nKeep the painted gouache texture and colors of the image throughout. Slow, heavy, majestic movement.\n\nAudio: deep rock cracking, a low rumble, stones falling far below. Music: none. Dialogue: none.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P02_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P02_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_JGwfzMGmtrGCDdXIwq7kA3V7z689eVjP.mp4",
+    "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P02_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P02_0.png",
     "last_frame": null,
-    "seconds": "4",
-    "video_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. At dawn, the man walks slowly in from the left along the river bank and stops, looking at the woman sitting on the flat rock. She slowly turns her head toward him. Mist drifts on the water, the light is soft and pale gold. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: footsteps on grass, calm river, dawn birds. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "seconds": "8",
+    "video_prompt": "The camera stays completely still, behind a small woman in a coral cardigan standing on a narrow stone bridge. One continuous shot with no cuts.\n\nAhead of her, the colossal face carved in the cliff stays calm, eyes closed. Cracks spread around its shoulders; slowly and heavily, the stone giant pulls itself out of the cliff, chest and arms coming free, rocks and dust falling into the chasm, until it stands at full height at the end of the bridge, blocking the way. The woman does not move.\n\nKeep the painted gouache texture and colors of the image throughout. Slow, heavy, majestic movement.\n\nAudio: deep rock cracking, a low rumble, stones falling far below. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
     "ident": "P03",
-    "title": "Midi : il s'est assis plus près",
-    "anim_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. Bright clear midday light. The man sits on the edge of the flat rock at a small distance from the woman, his helmet resting on the stone beside him. They talk quietly; he smiles and she laughs softly, turning her face toward him. The river sparkles in the sun. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, birdsong, distant insects. Music: none. Dialogue: none.",
+    "title": "Elle s'arrête, inspire et dit non, faiblement",
+    "anim_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P03_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P03_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_iIkGPqktasG8oQQ5tl6uP3hRaaBkVGZx.mp4",
+    "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P03_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P03_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. Bright clear midday light. The man sits on the edge of the flat rock at a small distance from the woman, his helmet resting on the stone beside him. They talk quietly; he smiles and she laughs softly, turning her face toward him. The river sparkles in the sun. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, birdsong, distant insects. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
     "ident": "P04",
-    "title": "Crépuscule : côte à côte",
-    "anim_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. At dusk, the man and the woman sit side by side on the flat rock, turned toward each other. She leans slightly closer to him and they hold each other's gaze in silence. The pink and gold sky glows on the water, the river flows slowly. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, evening crickets, light breeze. Music: none. Dialogue: none.",
+    "title": "Le géant immobile, en entier, au bout du pont",
+    "anim_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P04_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P04_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_2WTkkmpIjtUezV4y8ZFOznHCfNP6cL12.mp4",
+    "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P04_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P04_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. At dusk, the man and the woman sit side by side on the flat rock, turned toward each other. She leans slightly closer to him and they hold each other's gaze in silence. The pink and gold sky glows on the water, the river flows slowly. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, evening crickets, light breeze. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
     "ident": "P05",
-    "title": "Ardenne couché, les regarde",
-    "anim_prompt": "Static camera. The greyhound lies on the river bank, head resting on its front paws. It slowly raises its eyes toward the right of the frame, its ears twitch once, then it sighs and settles its head back down, still watching. The grass moves softly in the evening breeze. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft dog sigh, calm river, evening crickets. Music: none. Dialogue: none.",
+    "title": "Elle crie de toute sa voix",
+    "anim_prompt": "The camera stays completely still. One small, short camera jolt at the moment of the push, then stillness. One continuous take with no cuts. Nobody enters or leaves the frame.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P05_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P05_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_i4FWuzNxzKBuynPecpPFrCa748FSLl6q.mp4",
+    "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P05_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P05_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Static camera. The greyhound lies on the river bank, head resting on its front paws. It slowly raises its eyes toward the right of the frame, its ears twitch once, then it sighs and settles its head back down, still watching. The grass moves softly in the evening breeze. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft dog sigh, calm river, evening crickets. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "The camera stays completely still. One small, short camera jolt at the moment of the push, then stillness. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
     "ident": "P06",
-    "title": "« Deviens ma femme. »",
-    "anim_prompt": "Static camera, profile medium shot. The man, kneeling on one knee on the flat rock, holds the woman's hand gently in both of his and looks up into her eyes. After a short breath, he says softly and seriously, in French: \"Deviens ma femme.\" She stays still, listening, her lips closed. The red cloak lies on the stone, the river glows pink and gold behind them. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze, faint chain-mail rustle. Music: none. Dialogue: the man says in French, softly: \"Deviens ma femme.\"",
+    "title": "Une fissure court jusqu'au visage ; le géant s'effondre en blocs",
+    "anim_prompt": "Low-angle view, the camera stays completely still. One continuous shot with no cuts.\n\nThe colossal stone giant stands motionless at the end of the bridge. Suddenly a bright crack runs up through its body to its face. The giant breaks apart and collapses into large stone blocks that tumble onto the bridge and down into the chasm. A cloud of golden dust rises, then slowly begins to settle. Nothing remains standing.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: a sharp crack running through stone, then the heavy crash of falling rocks. Music: none. Dialogue: none.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P06_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P06_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_NVuiUEIaO3sxM4N0tIHJYGsbjQ15bqKi.mp4",
+    "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P06_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P06_0.png",
     "last_frame": null,
     "seconds": "6",
-    "video_prompt": "Static camera, profile medium shot. The man, kneeling on one knee on the flat rock, holds the woman's hand gently in both of his and looks up into her eyes. After a short breath, he says softly and seriously, in French: \"Deviens ma femme.\" She stays still, listening, her lips closed. The red cloak lies on the stone, the river glows pink and gold behind them. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze, faint chain-mail rustle. Music: none. Dialogue: the man says in French, softly: \"Deviens ma femme.\"\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "Low-angle view, the camera stays completely still. One continuous shot with no cuts.\n\nThe colossal stone giant stands motionless at the end of the bridge. Suddenly a bright crack runs up through its body to its face. The giant breaks apart and collapses into large stone blocks that tumble onto the bridge and down into the chasm. A cloud of golden dust rises, then slowly begins to settle. Nothing remains standing.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: a sharp crack running through stone, then the heavy crash of falling rocks. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
     "ident": "P07",
-    "title": "« J'accepte. Mais écoute bien. »",
-    "anim_prompt": "Static camera, close-up. The woman smiles tenderly, then her smile slowly fades and her eyes become grave and serious. She speaks softly but firmly, in French: \"J'accepte.\" A short pause, then: \"Mais écoute bien.\" Her copper hair moves slightly in the breeze, the river glows behind her. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze. Music: none. Dialogue: the woman says in French: \"J'accepte. Mais écoute bien.\"",
+    "title": "La poussière retombe ; elle est surprise par sa propre voix",
+    "anim_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P07_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P07_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_meORWagYMTw28ZH9yOCfcH8o2IyVOLl8.mp4",
+    "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P07_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P07_0.png",
     "last_frame": null,
-    "seconds": "6",
-    "video_prompt": "Static camera, close-up. The woman smiles tenderly, then her smile slowly fades and her eyes become grave and serious. She speaks softly but firmly, in French: \"J'accepte.\" A short pause, then: \"Mais écoute bien.\" Her copper hair moves slightly in the breeze, the river glows behind her. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze. Music: none. Dialogue: the woman says in French: \"J'accepte. Mais écoute bien.\"\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
     "ident": "P08",
-    "title": "Elle montre le sommet du Bock",
-    "anim_prompt": "Low-angle wide shot. The woman, standing on the flat rock, raises her right arm slowly and points up at the bare top of the sandstone cliff. The camera tilts up very slowly along her arm toward the summit, where only rock, grass and a few trees stand against the pink and gold sky. Her hair and gown move in the wind. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: wind on the cliff, calm river below. Music: none. Dialogue: none.",
+    "title": "Elle reprend sa marche ; les blocs au premier plan, le creux dans la paroi",
+    "anim_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P08_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P08_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_UNqXs9jYMzdNBg8iO5gVUfEgPIfSv1pn.mp4",
+    "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P08_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P08_0.png",
     "last_frame": null,
-    "seconds": "6",
-    "video_prompt": "Low-angle wide shot. The woman, standing on the flat rock, raises her right arm slowly and points up at the bare top of the sandstone cliff. The camera tilts up very slowly along her arm toward the summit, where only rock, grass and a few trees stand against the pink and gold sky. Her hair and gown move in the wind. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: wind on the cliff, calm river below. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "seconds": "4",
+    "video_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
     "ident": "P09",
-    "title": "Siegfried écoute",
-    "anim_prompt": "Static camera, close-up. The man listens in silence, looking up toward the right of the frame, grave and attentive, his lips closed. He blinks slowly once and swallows, moved. A light breeze stirs his hair and the fur of his collar. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze. Music: none. Dialogue: none.",
+    "title": "Les blocs se rassemblent : un second géant, plus grand, lève une main vers elle",
+    "anim_prompt": "Wide view, the camera stays completely still. One continuous shot with no cuts.\n\nOn the bridge, the small woman in a coral cardigan walks away toward the cliff. In the foreground, the large broken stone blocks start to tremble, roll and rise, assembling piece by piece into a second, even taller stone giant that stands up between the camera and the woman. The giant slowly raises one enormous open hand toward her, palm up. The woman stops walking.\n\nKeep the painted gouache texture and colors of the image throughout. Slow, heavy movement.\n\nAudio: stones grinding and rolling, a deep rumble growing louder. Music: none. Dialogue: none.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P09_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P09_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_yZHmNHDmKC2lkJm7IyZWNpPghuOZ3Ahu.mp4",
+    "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P09_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P09_0.png",
     "last_frame": null,
-    "seconds": "4",
-    "video_prompt": "Static camera, close-up. The man listens in silence, looking up toward the right of the frame, grave and attentive, his lips closed. He blinks slowly once and swallows, moved. A light breeze stirs his hair and the fur of his collar. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "seconds": "8",
+    "video_prompt": "Wide view, the camera stays completely still. One continuous shot with no cuts.\n\nOn the bridge, the small woman in a coral cardigan walks away toward the cliff. In the foreground, the large broken stone blocks start to tremble, roll and rise, assembling piece by piece into a second, even taller stone giant that stands up between the camera and the woman. The giant slowly raises one enormous open hand toward her, palm up. The woman stops walking.\n\nKeep the painted gouache texture and colors of the image throughout. Slow, heavy movement.\n\nAudio: stones grinding and rolling, a deep rumble growing louder. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
     "ident": "P10",
-    "title": "« Personne ne me verra. Personne. »",
-    "anim_prompt": "Static camera, close-up. The woman looks straight into the camera with a grave, intense gaze. She says slowly, in a low voice, in French: \"Personne ne me verra.\" A short pause, then, almost in a whisper: \"Personne.\" The wind lifts a few strands of her copper hair. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: wind, calm river. Music: none. Dialogue: the woman says in French, low and slow: \"Personne ne me verra. Personne.\"",
+    "title": "Elle s'est retournée, le visage levé vers le géant hors champ",
+    "anim_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P10_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P10_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_yH7aVeKuDnAPgTIEOjoBOyXOZ0DgoReQ.mp4",
+    "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P10_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P10_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Static camera, close-up. The woman looks straight into the camera with a grave, intense gaze. She says slowly, in a low voice, in French: \"Personne ne me verra.\" A short pause, then, almost in a whisper: \"Personne.\" The wind lifts a few strands of her copper hair. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: wind, calm river. Music: none. Dialogue: the woman says in French, low and slow: \"Personne ne me verra. Personne.\"\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
     "ident": "P11",
-    "title": "« Pourquoi le samedi ? »",
-    "anim_prompt": "Static camera, close-up. The man frowns very slightly, puzzled and tender, and asks gently, in French: \"Pourquoi le samedi ?\" Then he waits for the answer, his eyes searching hers off-screen on the right. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze. Music: none. Dialogue: the man asks gently in French: \"Pourquoi le samedi ?\"",
+    "title": "La main de pierre ouverte, tendue vers elle",
+    "anim_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P11_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P11_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_M6duvlZ9mnP4fGkLoN3XGDinIuMd8QOJ.mp4",
+    "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P11_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P11_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Static camera, close-up. The man frowns very slightly, puzzled and tender, and asks gently, in French: \"Pourquoi le samedi ?\" Then he waits for the answer, his eyes searching hers off-screen on the right. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze. Music: none. Dialogue: the man asks gently in French: \"Pourquoi le samedi ?\"\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
     "ident": "P12",
-    "title": "Un doigt sur ses lèvres",
-    "anim_prompt": "Static camera, medium close-up of two faces. The woman keeps her index finger gently on the man's lips and slowly shakes her head once, with a faint secret smile. He looks up at her in silence and does not move. Neither of them speaks. The river glows behind them. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: only the calm river. Music: none. Dialogue: none.",
+    "title": "Elle prend son souffle pour répondre",
+    "anim_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P12_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P12_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_EQhe4RdWOATlD7melf9VyWprzCY2NwgI.mp4",
+    "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P12_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P12_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Static camera, medium close-up of two faces. The woman keeps her index finger gently on the man's lips and slowly shakes her head once, with a faint secret smile. He looks up at her in silence and does not move. Neither of them speaks. The river glows behind them. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: only the calm river. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P12b",
+    "title": "Ses lèvres s'ouvrent, rien ne sort",
+    "anim_prompt": "Gros plan. Ses lèvres s'ouvrent, rien ne sort. Son : Un souffle, l'amorce d'un « n… » qui s'éteint.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P12b_0.png"
+      }
+    ],
+    "video_url": null,
+    "skip_night": false,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P12b_0.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Gros plan. Ses lèvres s'ouvrent, rien ne sort. Son : Un souffle, l'amorce d'un « n… » qui s'éteint.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
     "ident": "P13",
-    "title": "Les mains jointes : « Je le jure. »",
-    "anim_prompt": "Static camera, close-up insert. The two clasped hands tighten gently around each other. A golden reflection from the river slowly slides across their fingers, glints, and passes. The bracer and the cream linen sleeve stay unchanged. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river lapping, a faint shimmering sound as the light passes. Music: none. Dialogue: none.",
+    "title": "La main occupe tout son champ de vision",
+    "anim_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P13_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P13_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_3hnbGNVg4RJDZsiDzP5mFk5r29BQ6jk9.mp4",
+    "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P13_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P13_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Static camera, close-up insert. The two clasped hands tighten gently around each other. A golden reflection from the river slowly slides across their fingers, glints, and passes. The bracer and the cream linen sleeve stay unchanged. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river lapping, a faint shimmering sound as the light passes. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
     "ident": "P14",
-    "title": "Le fil d'or noué au poignet",
-    "anim_prompt": "Static camera, close-up insert. The woman's slender fingers finish tying the fine shining golden thread around the man's left wrist, just above his leather bracer: she pulls the knot gently tight, the thread glints, and her fingers slowly withdraw. The thread stays on his wrist. Warm dusk light. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, a very soft shimmer when the knot is tied. Music: none. Dialogue: none.",
+    "title": "Coupe sèche : il tire la chaise et s'assoit en face d'elle",
+    "anim_prompt": "A small café at the end of the afternoon, the camera stays completely still. One continuous shot with no cuts.\n\nIn the right foreground, a man's hand pulls the bentwood chair back across the terracotta floor tiles; he sits down with his back to the camera, and his right forearm comes to rest on the marble table near his coffee cup. Across the table, the woman on the plum banquette stays still, both hands around her cup, her eyes on him.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: a chair scraping on tiles, a quiet café ambience. Music: none. Dialogue: none.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P14_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P14_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_a2tI0QkL2QSBbUFsiK2LILmVVMUwJdeB.mp4",
+    "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P14_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P14_0.png",
     "last_frame": null,
     "seconds": "6",
-    "video_prompt": "Static camera, close-up insert. The woman's slender fingers finish tying the fine shining golden thread around the man's left wrist, just above his leather bracer: she pulls the knot gently tight, the thread glints, and her fingers slowly withdraw. The thread stays on his wrist. Warm dusk light. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, a very soft shimmer when the knot is tied. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "A small café at the end of the afternoon, the camera stays completely still. One continuous shot with no cuts.\n\nIn the right foreground, a man's hand pulls the bentwood chair back across the terracotta floor tiles; he sits down with his back to the camera, and his right forearm comes to rest on the marble table near his coffee cup. Across the table, the woman on the plum banquette stays still, both hands around her cup, her eyes on him.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: a chair scraping on tiles, a quiet café ambience. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
     "ident": "P15",
-    "title": "La clé d'or apparaît dans sa paume",
-    "anim_prompt": "Static camera, close-up insert from above. The man's left hand lies open, palm up. A small warm golden glow appears in the middle of his palm, grows brighter, and slowly takes shape into an ornate golden key, which settles in his palm with a soft halo of light. The golden thread glints on his wrist. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: a clear, magical chime as the key appears, calm river. Music: none. Dialogue: none.",
+    "title": "Ses mains serrées sur la tasse, son regard glisse vers son sac",
+    "anim_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P15_0.png"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P15_1.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P15_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_gNQxAX4bB6Qe8EsLTt7z7aRkWc4k9SVc.mp4",
+    "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P15_0.png",
-    "last_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P15_1.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P15_0.png",
+    "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Static camera, close-up insert from above. The man's left hand lies open, palm up. A small warm golden glow appears in the middle of his palm, grows brighter, and slowly takes shape into an ornate golden key, which settles in his palm with a soft halo of light. The golden thread glints on his wrist. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: a clear, magical chime as the key appears, calm river. Music: none. Dialogue: none.\nThe shot starts exactly on the first frame and moves with smooth, continuous motion to end exactly on the composition of the last frame. Keep characters, clothing, props and set identical between the two frames.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
     "ident": "P16",
-    "title": "Le couple face au rocher nu",
-    "anim_prompt": "Wide shot from behind, very slow push-in toward the cliff. The man and the woman stand side by side on the river bank, hand in hand, looking up at the bare top of the great sandstone cliff. Her hair and his red cloak move in the evening wind. The pink and gold sky slowly darkens, the river glows. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: evening wind, calm river, distant crickets. Music: none. Dialogue: none.",
+    "title": "Le sac camel sur la banquette, contre la fenêtre",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P16_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P16_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_iUmNlPXKLQUxo380ghkvKtnksWQyGW9o.mp4",
+    "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P16_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P16_0.png",
     "last_frame": null,
-    "seconds": "6",
-    "video_prompt": "Wide shot from behind, very slow push-in toward the cliff. The man and the woman stand side by side on the river bank, hand in hand, looking up at the bare top of the great sandstone cliff. Her hair and his red cloak move in the evening wind. The pink and gold sky slowly darkens, the river glows. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: evening wind, calm river, distant crickets. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
     "ident": "P17",
-    "title": "Siegfried regarde la clé",
-    "anim_prompt": "Static camera, close-up. The man looks down at the golden key he holds in his left hand at chest height. He turns it slowly once between his fingers; its soft glow flickers on his beard and face. His expression is grave and thoughtful. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, a faint metallic shimmer. Music: none. Dialogue: none.",
+    "title": "Elle baisse les yeux sur sa tasse",
+    "anim_prompt": "Plan rapproché. Elle baisse les yeux sur sa tasse. Son : Ambiance café.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P17_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P17_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_fC4CoGEh1FcWTUUO3NokXpgbapRFKjIC.mp4",
+    "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P17_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P17_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Static camera, close-up. The man looks down at the golden key he holds in his left hand at chest height. He turns it slowly once between his fingers; its soft glow flickers on his beard and face. His expression is grave and thoughtful. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, a faint metallic shimmer. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "Plan rapproché. Elle baisse les yeux sur sa tasse. Son : Ambiance café.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
     "ident": "P18",
-    "title": "Sa main se referme sur la clé",
-    "anim_prompt": "Static camera, extreme close-up. The fingers slowly close tight over the golden key; a thin ray of golden light escapes between the fingers, flares once, and fades. Then the closed hand stays perfectly still. The golden thread glints on the wrist. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: a soft final chime, calm river. Music: none. Dialogue: none.",
+    "title": "Mathieu attend et la regarde",
+    "anim_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P18_0.png"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P18_1.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P18_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_d3u44wYeaLy6lnN6aXwLCcRVlyS1Jrdn.mp4",
+    "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P18_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P18_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Static camera, extreme close-up. The fingers slowly close tight over the golden key; a thin ray of golden light escapes between the fingers, flares once, and fades. Then the closed hand stays perfectly still. The golden thread glints on the wrist. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: a soft final chime, calm river. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
     "ident": "P19",
-    "title": "Serrure qui se referme sur la main, clé d'or, « La suite : Lucilinburhuc »",
-    "anim_prompt": "Générique de fin A. La serrure se referme sur la main fermée. La clé d'or tourne d'un quart de tour (clic), puis le bandeau « La suite : Lucilinburhuc » et LOEL CRÉATION.",
+    "title": "Elle a levé les yeux vers lui",
+    "anim_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P19_0.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P19_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_muGZMQBx4WytzYpJpE9Zz4OPgPLepDaC.mp4",
+    "video_url": null,
     "skip_night": false,
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep01/P19_0.png",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P19_0.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P20",
+    "title": "Elle l'écoute, sur ses gardes ; sa main à lui posée près de sa tasse",
+    "anim_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P20_0.png"
+      }
+    ],
+    "video_url": null,
+    "skip_night": false,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P20_0.png",
     "last_frame": null,
     "seconds": "5",
-    "video_prompt": "Générique de fin A. La serrure se referme sur la main fermée. La clé d'or tourne d'un quart de tour (clic), puis le bandeau « La suite : Lucilinburhuc » et LOEL CRÉATION.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
-    "ident": "P01-v",
-    "vertical_of": "P01",
-    "aspect_ratio": "9:16",
-    "title": "La rive au matin (9:16)",
-    "anim_prompt": "Static camera, the framing stays unchanged. Early morning on the river: soft mist drifts slowly across the blue-silver water and thins out, small ripples lap against the empty flat mossy rock, and the oak leaves on the left stir in a light breeze. Pale golden light grows slowly behind the cliffs. Nobody appears. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river lapping against the rock, a few dawn birds, light breeze. Music: none. Dialogue: none.",
+    "ident": "P21",
+    "title": "Elle écoute ; son regard commence à vaciller",
+    "anim_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P01_v_start.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P21_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_VTscy1fuDp7cZzEubBHQ3Bj34H3FY9QR.mp4",
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P01_v_start.png",
+    "video_url": null,
+    "skip_night": false,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P21_0.png",
+    "last_frame": null,
+    "seconds": "5",
+    "video_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P22",
+    "title": "Mathieu, les yeux dans les siens",
+    "anim_prompt": "Close-up of a man in a café, the camera stays completely still. One continuous shot with no cuts.\n\nHe looks at the woman sitting opposite him, just left of the camera, and says softly, in French: « Je suis désolé. » Small natural lip movement, one blink, his eyes stay on her. Nothing else moves.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: his quiet voice only. Music: none.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P22_0.png"
+      }
+    ],
+    "video_url": null,
+    "skip_night": false,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P22_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Static camera, the framing stays unchanged. Early morning on the river: soft mist drifts slowly across the blue-silver water and thins out, small ripples lap against the empty flat mossy rock, and the oak leaves on the left stir in a light breeze. Pale golden light grows slowly behind the cliffs. Nobody appears. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river lapping against the rock, a few dawn birds, light breeze. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "Close-up of a man in a café, the camera stays completely still. One continuous shot with no cuts.\n\nHe looks at the woman sitting opposite him, just left of the camera, and says softly, in French: « Je suis désolé. » Small natural lip movement, one blink, his eyes stay on her. Nothing else moves.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: his quiet voice only. Music: none.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
-    "ident": "P02-v",
-    "vertical_of": "P02",
-    "aspect_ratio": "9:16",
-    "title": "Aube : il revient, elle est là (9:16)",
-    "anim_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. At dawn, the man walks slowly in from the left along the river bank and stops, looking at the woman sitting on the flat rock. She slowly turns her head toward him. Mist drifts on the water, the light is soft and pale gold. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: footsteps on grass, calm river, dawn birds. Music: none. Dialogue: none.",
+    "ident": "P23",
+    "title": "Elle ne répond pas tout de suite",
+    "anim_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P02_v_start.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P23_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_06aKPikmkEaN4ERKijWV4jQWmpKy6iPM.mp4",
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P02_v_start.png",
+    "video_url": null,
+    "skip_night": false,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P23_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. At dawn, the man walks slowly in from the left along the river bank and stops, looking at the woman sitting on the flat rock. She slowly turns her head toward him. Mist drifts on the water, the light is soft and pale gold. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: footsteps on grass, calm river, dawn birds. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
-    "ident": "P03-v",
-    "vertical_of": "P03",
-    "aspect_ratio": "9:16",
-    "title": "Midi : il s'est assis plus près (9:16)",
-    "anim_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. Bright clear midday light. The man sits on the edge of the flat rock at a small distance from the woman, his helmet resting on the stone beside him. They talk quietly; he smiles and she laughs softly, turning her face toward him. The river sparkles in the sun. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, birdsong, distant insects. Music: none. Dialogue: none.",
+    "ident": "P24",
+    "title": "Même plan que P20",
+    "anim_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P03_v_start.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P24_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_8xSRddIgpChk2sQMQFovTynfiIPheHl7.mp4",
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P03_v_start.png",
-    "last_frame": null,
-    "seconds": "4",
-    "video_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. Bright clear midday light. The man sits on the edge of the flat rock at a small distance from the woman, his helmet resting on the stone beside him. They talk quietly; he smiles and she laughs softly, turning her face toward him. The river sparkles in the sun. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, birdsong, distant insects. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
-  },
-  {
-    "ident": "P04-v",
-    "vertical_of": "P04",
-    "aspect_ratio": "9:16",
-    "title": "Crépuscule : côte à côte (9:16)",
-    "anim_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. At dusk, the man and the woman sit side by side on the flat rock, turned toward each other. She leans slightly closer to him and they hold each other's gaze in silence. The pink and gold sky glows on the water, the river flows slowly. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, evening crickets, light breeze. Music: none. Dialogue: none.",
-    "images": [
-      {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P04_v_start.png"
-      }
-    ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_M3H5lCF8iAQTimPRXx9KyHuCDJ7hTrqJ.mp4",
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P04_v_start.png",
-    "last_frame": null,
-    "seconds": "4",
-    "video_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. At dusk, the man and the woman sit side by side on the flat rock, turned toward each other. She leans slightly closer to him and they hold each other's gaze in silence. The pink and gold sky glows on the water, the river flows slowly. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, evening crickets, light breeze. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
-  },
-  {
-    "ident": "P05-v",
-    "vertical_of": "P05",
-    "aspect_ratio": "9:16",
-    "title": "Ardenne couché, les regarde (9:16)",
-    "anim_prompt": "Static camera. The greyhound lies on the river bank, head resting on its front paws. It slowly raises its eyes toward the right of the frame, its ears twitch once, then it sighs and settles its head back down, still watching. The grass moves softly in the evening breeze. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft dog sigh, calm river, evening crickets. Music: none. Dialogue: none.",
-    "images": [
-      {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P05_v_start.png"
-      }
-    ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_c5hwHHfYw5KplDN9nL7JFtMwQvtApC6d.mp4",
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P05_v_start.png",
-    "last_frame": null,
-    "seconds": "4",
-    "video_prompt": "Static camera. The greyhound lies on the river bank, head resting on its front paws. It slowly raises its eyes toward the right of the frame, its ears twitch once, then it sighs and settles its head back down, still watching. The grass moves softly in the evening breeze. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft dog sigh, calm river, evening crickets. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
-  },
-  {
-    "ident": "P06-v",
-    "vertical_of": "P06",
-    "aspect_ratio": "9:16",
-    "title": "« Deviens ma femme. » (9:16)",
-    "anim_prompt": "Static camera, profile medium shot. The man, kneeling on one knee on the flat rock, holds the woman's hand gently in both of his and looks up into her eyes. After a short breath, he says softly and seriously, in French: \"Deviens ma femme.\" She stays still, listening, her lips closed. The red cloak lies on the stone, the river glows pink and gold behind them. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze, faint chain-mail rustle. Music: none. Dialogue: the man says in French, softly: \"Deviens ma femme.\"",
-    "images": [
-      {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P06_v_start.png"
-      }
-    ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_XMeObjdhsrOpk57855zCTD31ZxoI7Qcq.mp4",
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P06_v_start.png",
+    "video_url": null,
+    "skip_night": false,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P24_0.png",
     "last_frame": null,
     "seconds": "6",
-    "video_prompt": "Static camera, profile medium shot. The man, kneeling on one knee on the flat rock, holds the woman's hand gently in both of his and looks up into her eyes. After a short breath, he says softly and seriously, in French: \"Deviens ma femme.\" She stays still, listening, her lips closed. The red cloak lies on the stone, the river glows pink and gold behind them. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze, faint chain-mail rustle. Music: none. Dialogue: the man says in French, softly: \"Deviens ma femme.\"\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
-    "ident": "P07-v",
-    "vertical_of": "P07",
-    "aspect_ratio": "9:16",
-    "title": "« J'accepte. Mais écoute bien. » (9:16)",
-    "anim_prompt": "Static camera, close-up. The woman smiles tenderly, then her smile slowly fades and her eyes become grave and serious. She speaks softly but firmly, in French: \"J'accepte.\" A short pause, then: \"Mais écoute bien.\" Her copper hair moves slightly in the breeze, the river glows behind her. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze. Music: none. Dialogue: the woman says in French: \"J'accepte. Mais écoute bien.\"",
+    "ident": "P25",
+    "title": "Ses mains à lui autour de sa tasse : des mains qui travaillent",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P07_v_start.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P25_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_9FPxDLNkMY9fswANcOATfvWdJ8lnTH5h.mp4",
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P07_v_start.png",
-    "last_frame": null,
-    "seconds": "6",
-    "video_prompt": "Static camera, close-up. The woman smiles tenderly, then her smile slowly fades and her eyes become grave and serious. She speaks softly but firmly, in French: \"J'accepte.\" A short pause, then: \"Mais écoute bien.\" Her copper hair moves slightly in the breeze, the river glows behind her. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze. Music: none. Dialogue: the woman says in French: \"J'accepte. Mais écoute bien.\"\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
-  },
-  {
-    "ident": "P08-v",
-    "vertical_of": "P08",
-    "aspect_ratio": "9:16",
-    "title": "Elle montre le sommet du Bock (9:16)",
-    "anim_prompt": "Low-angle wide shot. The woman, standing on the flat rock, raises her right arm slowly and points up at the bare top of the sandstone cliff. The camera tilts up very slowly along her arm toward the summit, where only rock, grass and a few trees stand against the pink and gold sky. Her hair and gown move in the wind. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: wind on the cliff, calm river below. Music: none. Dialogue: none.",
-    "images": [
-      {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P08_v_start.png"
-      }
-    ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_ZELpY7mKKFHPYSyBv4Ef1TxepQRkqLsx.mp4",
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P08_v_start.png",
-    "last_frame": null,
-    "seconds": "6",
-    "video_prompt": "Low-angle wide shot. The woman, standing on the flat rock, raises her right arm slowly and points up at the bare top of the sandstone cliff. The camera tilts up very slowly along her arm toward the summit, where only rock, grass and a few trees stand against the pink and gold sky. Her hair and gown move in the wind. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: wind on the cliff, calm river below. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
-  },
-  {
-    "ident": "P09-v",
-    "vertical_of": "P09",
-    "aspect_ratio": "9:16",
-    "title": "Siegfried écoute (9:16)",
-    "anim_prompt": "Static camera, close-up. The man listens in silence, looking up toward the right of the frame, grave and attentive, his lips closed. He blinks slowly once and swallows, moved. A light breeze stirs his hair and the fur of his collar. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze. Music: none. Dialogue: none.",
-    "images": [
-      {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P09_v_start.png"
-      }
-    ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_1zx1EhxyRQQPI6bqWczDlD4sNMdMG5ku.mp4",
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P09_v_start.png",
+    "video_url": null,
+    "skip_night": false,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P25_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Static camera, close-up. The man listens in silence, looking up toward the right of the frame, grave and attentive, his lips closed. He blinks slowly once and swallows, moved. A light breeze stirs his hair and the fur of his collar. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
-    "ident": "P10-v",
-    "vertical_of": "P10",
-    "aspect_ratio": "9:16",
-    "title": "« Personne ne me verra. Personne. » (9:16)",
-    "anim_prompt": "Static camera, close-up. The woman looks straight into the camera with a grave, intense gaze. She says slowly, in a low voice, in French: \"Personne ne me verra.\" A short pause, then, almost in a whisper: \"Personne.\" The wind lifts a few strands of her copper hair. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: wind, calm river. Music: none. Dialogue: the woman says in French, low and slow: \"Personne ne me verra. Personne.\"",
+    "ident": "P26",
+    "title": "Eux deux de profil, face à face, la fenêtre au fond",
+    "anim_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P10_v_start.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P26_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_iZdLQ3zuF73IaecpKubj52V2dNC1G3k2.mp4",
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P10_v_start.png",
+    "video_url": null,
+    "skip_night": false,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P26_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Static camera, close-up. The woman looks straight into the camera with a grave, intense gaze. She says slowly, in a low voice, in French: \"Personne ne me verra.\" A short pause, then, almost in a whisper: \"Personne.\" The wind lifts a few strands of her copper hair. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: wind, calm river. Music: none. Dialogue: the woman says in French, low and slow: \"Personne ne me verra. Personne.\"\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
-    "ident": "P11-v",
-    "vertical_of": "P11",
-    "aspect_ratio": "9:16",
-    "title": "« Pourquoi le samedi ? » (9:16)",
-    "anim_prompt": "Static camera, close-up. The man frowns very slightly, puzzled and tender, and asks gently, in French: \"Pourquoi le samedi ?\" Then he waits for the answer, his eyes searching hers off-screen on the right. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze. Music: none. Dialogue: the man asks gently in French: \"Pourquoi le samedi ?\"",
+    "ident": "P27",
+    "title": "Elle cherche son regard",
+    "anim_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P11_v_start.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P27_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_HKjBpBfRZrLwrpJBo9jbgNgOmxc5DQfj.mp4",
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P11_v_start.png",
+    "video_url": null,
+    "skip_night": false,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P27_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Static camera, close-up. The man frowns very slightly, puzzled and tender, and asks gently, in French: \"Pourquoi le samedi ?\" Then he waits for the answer, his eyes searching hers off-screen on the right. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, light breeze. Music: none. Dialogue: the man asks gently in French: \"Pourquoi le samedi ?\"\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
-    "ident": "P12-v",
-    "vertical_of": "P12",
-    "aspect_ratio": "9:16",
-    "title": "Un doigt sur ses lèvres (9:16)",
-    "anim_prompt": "Static camera, medium close-up of two faces. The woman keeps her index finger gently on the man's lips and slowly shakes her head once, with a faint secret smile. He looks up at her in silence and does not move. Neither of them speaks. The river glows behind them. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: only the calm river. Music: none. Dialogue: none.",
+    "ident": "P28",
+    "title": "Il ne détourne pas les yeux ; la serveuse passe derrière lui",
+    "anim_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P12_v_start.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P28_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_DRRA48WMl3oFafVajLMiKBW9UZCiXWr1.mp4",
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P12_v_start.png",
+    "video_url": null,
+    "skip_night": false,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P28_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Static camera, medium close-up of two faces. The woman keeps her index finger gently on the man's lips and slowly shakes her head once, with a faint secret smile. He looks up at her in silence and does not move. Neither of them speaks. The river glows behind them. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: only the calm river. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
-    "ident": "P13-v",
-    "vertical_of": "P13",
-    "aspect_ratio": "9:16",
-    "title": "Les mains jointes : « Je le jure. » (9:16)",
-    "anim_prompt": "Static camera, close-up insert. The two clasped hands tighten gently around each other. A golden reflection from the river slowly slides across their fingers, glints, and passes. The bracer and the cream linen sleeve stay unchanged. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river lapping, a faint shimmering sound as the light passes. Music: none. Dialogue: none.",
+    "ident": "P29",
+    "title": "Elle le dit doucement",
+    "anim_prompt": "Close-up of a woman in a café, the camera stays completely still. One continuous shot with no cuts.\n\nShe looks at her brother just right of the camera and says very softly, in French: « J'avais peur de te dire non. » Then she slowly lowers her eyes. Small natural lip movement, no tears.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: her quiet voice only. Music: none.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P13_v_start.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P29_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_jlCGWTLX1SBl18Cxh9uEOd2LxBnUMOS2.mp4",
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P13_v_start.png",
+    "video_url": null,
+    "skip_night": false,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P29_0.png",
+    "last_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P30_0.png",
+    "seconds": "4",
+    "video_prompt": "Close-up of a woman in a café, the camera stays completely still. One continuous shot with no cuts.\n\nShe looks at her brother just right of the camera and says very softly, in French: « J'avais peur de te dire non. » Then she slowly lowers her eyes. Small natural lip movement, no tears.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: her quiet voice only. Music: none.\nThe shot starts exactly on the first frame and moves with smooth, continuous motion to end exactly on the composition of the last frame. Keep characters, clothing, props and set identical between the two frames.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P30",
+    "title": "Elle baisse les yeux",
+    "anim_prompt": "Gros plan. Elle baisse les yeux. Son : Silence de dialogue.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P30_0.png"
+      }
+    ],
+    "video_url": null,
+    "skip_night": false,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P30_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Static camera, close-up insert. The two clasped hands tighten gently around each other. A golden reflection from the river slowly slides across their fingers, glints, and passes. The bracer and the cream linen sleeve stay unchanged. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river lapping, a faint shimmering sound as the light passes. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "Gros plan. Elle baisse les yeux. Son : Silence de dialogue.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
-    "ident": "P14-v",
-    "vertical_of": "P14",
-    "aspect_ratio": "9:16",
-    "title": "Le fil d'or noué au poignet (9:16)",
-    "anim_prompt": "Static camera, close-up insert. The woman's slender fingers finish tying the fine shining golden thread around the man's left wrist, just above his leather bracer: she pulls the knot gently tight, the thread glints, and her fingers slowly withdraw. The thread stays on his wrist. Warm dusk light. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, a very soft shimmer when the knot is tied. Music: none. Dialogue: none.",
+    "ident": "P31",
+    "title": "Il reçoit la phrase sans se défendre, hoche légèrement la tête",
+    "anim_prompt": "Plan rapproché (contrechamp). Il reçoit la phrase sans se défendre, hoche légèrement la tête. Son : Ambiance café.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P14_v_start.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P31_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_Fgfhn2hW7lytYQFIHduXaQ72YxY95Z0R.mp4",
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P14_v_start.png",
-    "last_frame": null,
-    "seconds": "6",
-    "video_prompt": "Static camera, close-up insert. The woman's slender fingers finish tying the fine shining golden thread around the man's left wrist, just above his leather bracer: she pulls the knot gently tight, the thread glints, and her fingers slowly withdraw. The thread stays on his wrist. Warm dusk light. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, a very soft shimmer when the knot is tied. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
-  },
-  {
-    "ident": "P15-v",
-    "vertical_of": "P15",
-    "aspect_ratio": "9:16",
-    "title": "La clé d'or apparaît dans sa paume (9:16)",
-    "anim_prompt": "Static camera, close-up insert from above. The man's left hand lies open, palm up. A small warm golden glow appears in the middle of his palm, grows brighter, and slowly takes shape into an ornate golden key, which settles in his palm with a soft halo of light. The golden thread glints on his wrist. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: a clear, magical chime as the key appears, calm river. Music: none. Dialogue: none.",
-    "images": [
-      {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P15_v_start.png"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P15_v_end.png"
-      }
-    ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_zLwaaSMAulFJqbnq2WYb40rajCD8gla7.mp4",
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P15_v_start.png",
-    "last_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P15_v_end.png",
-    "seconds": "4",
-    "video_prompt": "Static camera, close-up insert from above. The man's left hand lies open, palm up. A small warm golden glow appears in the middle of his palm, grows brighter, and slowly takes shape into an ornate golden key, which settles in his palm with a soft halo of light. The golden thread glints on his wrist. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: a clear, magical chime as the key appears, calm river. Music: none. Dialogue: none.\nThe shot starts exactly on the first frame and moves with smooth, continuous motion to end exactly on the composition of the last frame. Keep characters, clothing, props and set identical between the two frames.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
-  },
-  {
-    "ident": "P16-v",
-    "vertical_of": "P16",
-    "aspect_ratio": "9:16",
-    "title": "Le couple face au rocher nu (9:16)",
-    "anim_prompt": "Wide shot from behind, very slow push-in toward the cliff. The man and the woman stand side by side on the river bank, hand in hand, looking up at the bare top of the great sandstone cliff. Her hair and his red cloak move in the evening wind. The pink and gold sky slowly darkens, the river glows. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: evening wind, calm river, distant crickets. Music: none. Dialogue: none.",
-    "images": [
-      {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P16_v_start.png"
-      }
-    ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_moyjiJteb5eDY1YaHujBudnw6Q66WswH.mp4",
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P16_v_start.png",
-    "last_frame": null,
-    "seconds": "6",
-    "video_prompt": "Wide shot from behind, very slow push-in toward the cliff. The man and the woman stand side by side on the river bank, hand in hand, looking up at the bare top of the great sandstone cliff. Her hair and his red cloak move in the evening wind. The pink and gold sky slowly darkens, the river glows. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: evening wind, calm river, distant crickets. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
-  },
-  {
-    "ident": "P17-v",
-    "vertical_of": "P17",
-    "aspect_ratio": "9:16",
-    "title": "Siegfried regarde la clé (9:16)",
-    "anim_prompt": "Static camera, close-up. The man looks down at the golden key he holds in his left hand at chest height. He turns it slowly once between his fingers; its soft glow flickers on his beard and face. His expression is grave and thoughtful. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, a faint metallic shimmer. Music: none. Dialogue: none.",
-    "images": [
-      {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P17_v_start.png"
-      }
-    ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_rJhxz1DspvVScVuso5sY2KJe06O7WsXL.mp4",
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P17_v_start.png",
+    "video_url": null,
+    "skip_night": false,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P31_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Static camera, close-up. The man looks down at the golden key he holds in his left hand at chest height. He turns it slowly once between his fingers; its soft glow flickers on his beard and face. His expression is grave and thoughtful. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: calm river, a faint metallic shimmer. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "Plan rapproché (contrechamp). Il reçoit la phrase sans se défendre, hoche légèrement la tête. Son : Ambiance café.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   },
   {
-    "ident": "P18-v",
-    "vertical_of": "P18",
-    "aspect_ratio": "9:16",
-    "title": "Sa main se referme sur la clé (9:16)",
-    "anim_prompt": "Static camera, extreme close-up. The fingers slowly close tight over the golden key; a thin ray of golden light escapes between the fingers, flares once, and fades. Then the closed hand stays perfectly still. The golden thread glints on the wrist. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: a soft final chime, calm river. Music: none. Dialogue: none.",
+    "ident": "P32",
+    "title": "Ses doigts se desserrent autour de la tasse",
+    "anim_prompt": "Close-up of two hands around a cream coffee cup on a marble table, the camera stays completely still. One continuous shot with no cuts.\n\nVery slowly, the fingers loosen their grip around the cup; the hands open and come to rest flat on the marble beside the saucer. Nothing else moves.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: a faint porcelain clink of the cup settling on its saucer. Music: none. Dialogue: none.",
     "images": [
       {
-        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P18_v_start.png"
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P32_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_4bNqmt308VxaOkcQFSucr6vMM2xBiNJv.mp4",
-    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep02/P18_v_start.png",
+    "video_url": null,
+    "skip_night": false,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P32_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Static camera, extreme close-up. The fingers slowly close tight over the golden key; a thin ray of golden light escapes between the fingers, flares once, and fades. Then the closed hand stays perfectly still. The golden thread glints on the wrist. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: a soft final chime, calm river. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
-    "project_uid": "c362974e-b99b-4047-ac3f-b8711a39f66e",
-    "project_name": "Melusina et Sigfried - Ep02"
+    "video_prompt": "Close-up of two hands around a cream coffee cup on a marble table, the camera stays completely still. One continuous shot with no cuts.\n\nVery slowly, the fingers loosen their grip around the cup; the hands open and come to rest flat on the marble beside the saucer. Nothing else moves.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: a faint porcelain clink of the cup settling on its saucer. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P33",
+    "title": "Ses mains ouvertes, les yeux baissés ; la main de Mathieu posée près de sa tasse",
+    "anim_prompt": "Cadrage A. Ses mains ouvertes, les yeux baissés ; la main de Mathieu posée près de sa tasse. Son : Piano feutré, ambiance en retrait.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P33_0.png"
+      }
+    ],
+    "video_url": null,
+    "skip_night": false,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P33_0.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Cadrage A. Ses mains ouvertes, les yeux baissés ; la main de Mathieu posée près de sa tasse. Son : Piano feutré, ambiance en retrait.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P34",
+    "title": "Elle relève les yeux vers son visage",
+    "anim_prompt": "Cadrage A. Elle relève les yeux vers son visage. Fondu au noir. Son : Piano.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P34_0.png"
+      }
+    ],
+    "video_url": null,
+    "skip_night": false,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P34_0.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Cadrage A. Elle relève les yeux vers son visage. Fondu au noir. Son : Piano.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
   }
 ]
