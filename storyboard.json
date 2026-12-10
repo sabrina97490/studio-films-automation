@@ -110,18 +110,18 @@
   {
     "ident": "P06",
     "title": "Une fissure court jusqu'au visage ; le géant s'effondre en blocs",
-    "anim_prompt": "Low-angle view, the camera stays completely still. One continuous shot with no cuts.\n\nThe colossal stone giant stands motionless at the end of the bridge. Suddenly a dark, jagged crack runs up through its body to its face, with no light and no glow inside it. Without changing shape first, the same giant breaks apart and collapses into large stone blocks that tumble onto the bridge and down into the chasm. A cloud of golden dust rises, then slowly begins to settle. Nothing remains standing.\n\nKeep the painted gouache texture and colors of the image throughout. No glowing cracks, no magic light, no lava.\n\nAudio: a sharp crack running through stone, then the heavy crash of falling rocks. Music: none. Dialogue: none.\n\nNegatif prompt : camera cut, change of angle, zoom, sudden jump, extra hands, extra fingers, malformed hands, duplicated objects, objects appearing or disappearing, text, subtitles, logo, photorealistic rendering, smooth 3D look, background music",
+    "anim_prompt": "Low-angle view, the camera stays completely still. One continuous shot with no cuts.\n\nThe colossal stone giant stands motionless at the end of the bridge. Suddenly a thin crack opens in the stone of its face and spreads down through its chest. The crack is painted in the same warm stone colors, only a little deeper in shade, with the same brushstrokes as the rest of the rock. Without changing shape first, the same giant breaks apart along this crack and collapses into large stone blocks that tumble onto the bridge and down into the chasm. A cloud of golden dust rises, then slowly begins to settle. Nothing remains standing.\n\nKeep the painted gouache texture and colors of the image throughout. The sky and the cliff do not change. No black lines, no outlines, no cartoon cracks, nothing drawn in the sky. No glowing cracks, no magic light, no lava.\n\nAudio: a sharp crack running through stone, then the heavy crash of falling rocks. Music: none. Dialogue: none.\n\nNegatif prompt : camera cut, change of angle, zoom, sudden jump, extra hands, extra fingers, malformed hands, duplicated objects, objects appearing or disappearing, text, subtitles, logo, photorealistic rendering, smooth 3D look, background music",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P06_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_itx2tJG2sA1njBPx0l8KMC5Mo9EEMOhW.mp4",
+    "video_url": null,
     "skip_night": false,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P06_0.png",
     "last_frame": null,
     "seconds": "6",
-    "video_prompt": "Low-angle view, the camera stays completely still. One continuous shot with no cuts.\n\nThe colossal stone giant stands motionless at the end of the bridge. Suddenly a dark, jagged crack runs up through its body to its face, with no light and no glow inside it. Without changing shape first, the same giant breaks apart and collapses into large stone blocks that tumble onto the bridge and down into the chasm. A cloud of golden dust rises, then slowly begins to settle. Nothing remains standing.\n\nKeep the painted gouache texture and colors of the image throughout. No glowing cracks, no magic light, no lava.\n\nAudio: a sharp crack running through stone, then the heavy crash of falling rocks. Music: none. Dialogue: none.\n\nNegatif prompt : camera cut, change of angle, zoom, sudden jump, extra hands, extra fingers, malformed hands, duplicated objects, objects appearing or disappearing, text, subtitles, logo, photorealistic rendering, smooth 3D look, background music\nKeep characters, clothing and set consistent with the first frame.",
+    "video_prompt": "Low-angle view, the camera stays completely still. One continuous shot with no cuts.\n\nThe colossal stone giant stands motionless at the end of the bridge. Suddenly a thin crack opens in the stone of its face and spreads down through its chest. The crack is painted in the same warm stone colors, only a little deeper in shade, with the same brushstrokes as the rest of the rock. Without changing shape first, the same giant breaks apart along this crack and collapses into large stone blocks that tumble onto the bridge and down into the chasm. A cloud of golden dust rises, then slowly begins to settle. Nothing remains standing.\n\nKeep the painted gouache texture and colors of the image throughout. The sky and the cliff do not change. No black lines, no outlines, no cartoon cracks, nothing drawn in the sky. No glowing cracks, no magic light, no lava.\n\nAudio: a sharp crack running through stone, then the heavy crash of falling rocks. Music: none. Dialogue: none.\n\nNegatif prompt : camera cut, change of angle, zoom, sudden jump, extra hands, extra fingers, malformed hands, duplicated objects, objects appearing or disappearing, text, subtitles, logo, photorealistic rendering, smooth 3D look, background music\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
     "project_name": "Et si - Ep06 - Geant"
   },
@@ -638,7 +638,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P34_0.png"
       }
     ],
-    "video_url": null,
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_gsCNG1J2DP1632m0O5NU3584l4durPQm.mp4",
     "skip_night": false,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P34_0.png",
     "last_frame": null,
