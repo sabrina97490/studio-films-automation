@@ -614,7 +614,7 @@
   {
     "ident": "P33",
     "title": "Ses mains ouvertes, les yeux baissés ; la main de Mathieu posée près de sa tasse",
-    "anim_prompt": "Cadrage A. Ses mains ouvertes, les yeux baissés ; la main de Mathieu posée près de sa tasse. Son : Piano feutré, ambiance en retrait.",
+    "anim_prompt": "A small café at the end of the afternoon, the camera stays completely still. One continuous shot with no cuts.\n\nThe woman on the plum banquette sits with both hands resting open on the marble table beside her cup, her eyes lowered, her face calm and soft. She breathes slowly; one natural blink. Across the table, the man's forearm and hand rest still near his cup. Steam rises gently from the cup. Nothing else moves.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: quiet café ambience. Music: none. Dialogue: none.",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P33_0.png"
@@ -625,14 +625,14 @@
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P33_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Cadrage A. Ses mains ouvertes, les yeux baissés ; la main de Mathieu posée près de sa tasse. Son : Piano feutré, ambiance en retrait.\nKeep characters, clothing and set consistent with the first frame.",
+    "video_prompt": "A small café at the end of the afternoon, the camera stays completely still. One continuous shot with no cuts.\n\nThe woman on the plum banquette sits with both hands resting open on the marble table beside her cup, her eyes lowered, her face calm and soft. She breathes slowly; one natural blink. Across the table, the man's forearm and hand rest still near his cup. Steam rises gently from the cup. Nothing else moves.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: quiet café ambience. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
     "project_name": "Et si - Ep06 - Geant"
   },
   {
     "ident": "P34",
     "title": "Elle relève les yeux vers son visage",
-    "anim_prompt": "Cadrage A. Elle relève les yeux vers son visage. Fondu au noir. Son : Piano.",
+    "anim_prompt": "A small café at the end of the afternoon, the camera stays completely still. One continuous shot with no cuts.\n\nThe woman on the plum banquette, her hands resting open on the marble table, slowly raises her eyes from the table to her brother's face, just above and to the right of the camera. Her look is calm and open, without a smile. She holds his gaze until the end. The man's hand stays still near his cup. Nothing else moves.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: quiet café ambience. Music: none. Dialogue: none.",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P34_0.png"
@@ -643,7 +643,7 @@
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P34_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Cadrage A. Elle relève les yeux vers son visage. Fondu au noir. Son : Piano.\nKeep characters, clothing and set consistent with the first frame.",
+    "video_prompt": "A small café at the end of the afternoon, the camera stays completely still. One continuous shot with no cuts.\n\nThe woman on the plum banquette, her hands resting open on the marble table, slowly raises her eyes from the table to her brother's face, just above and to the right of the camera. Her look is calm and open, without a smile. She holds his gaze until the end. The man's hand stays still near his cup. Nothing else moves.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: quiet café ambience. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
     "project_name": "Et si - Ep06 - Geant"
   },
@@ -785,6 +785,25 @@
     "project_name": "Et si - Ep06 - Geant"
   },
   {
+    "ident": "P06-v",
+    "vertical_of": "P06",
+    "aspect_ratio": "9:16",
+    "title": "Une fissure court jusqu'au visage ; le géant s'effondre en blocs (9:16)",
+    "anim_prompt": "Low-angle view, the camera stays completely still. One continuous shot with no cuts.\n\nThe colossal stone giant stands motionless at the end of the bridge. Its stone surface begins to split: the blocks of its body separate from each other along their natural joints, the same warm sandstone color, revealing only a little shadow between them. There is no drawn line on the stone. Then the whole giant collapses into large stone blocks that tumble onto the bridge and down into the chasm. A cloud of golden dust rises, then slowly begins to settle. Nothing remains standing.\n\nKeep the painted gouache texture and colors of the image throughout. The sky and the cliff do not change.\n\nAudio: a sharp crack running through stone, then the heavy crash of falling rocks. Music: none. Dialogue: none.\n\nPrompt négatif : le commun, plus `, black lines, black cracks, ink lines, outlines, cartoon cracks, comic style, lightning-shaped crack, glowing cracks, lava, voices, speech`.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P06_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P06_v_start.png",
+    "last_frame": null,
+    "seconds": "6",
+    "video_prompt": "Low-angle view, the camera stays completely still. One continuous shot with no cuts.\n\nThe colossal stone giant stands motionless at the end of the bridge. Its stone surface begins to split: the blocks of its body separate from each other along their natural joints, the same warm sandstone color, revealing only a little shadow between them. There is no drawn line on the stone. Then the whole giant collapses into large stone blocks that tumble onto the bridge and down into the chasm. A cloud of golden dust rises, then slowly begins to settle. Nothing remains standing.\n\nKeep the painted gouache texture and colors of the image throughout. The sky and the cliff do not change.\n\nAudio: a sharp crack running through stone, then the heavy crash of falling rocks. Music: none. Dialogue: none.\n\nPrompt négatif : le commun, plus `, black lines, black cracks, ink lines, outlines, cartoon cracks, comic style, lightning-shaped crack, glowing cracks, lava, voices, speech`.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
     "ident": "P07-v",
     "vertical_of": "P07",
     "aspect_ratio": "9:16",
@@ -819,6 +838,25 @@
     "last_frame": null,
     "seconds": "4",
     "video_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P09-v",
+    "vertical_of": "P09",
+    "aspect_ratio": "9:16",
+    "title": "Les blocs se rassemblent : un second géant, plus grand, lève une main vers elle (9:16)",
+    "anim_prompt": "Wide view, the camera stays completely still. One continuous shot with no cuts.\n\nOn the bridge, the small woman in a coral cardigan walks away toward the cliff. In the foreground, the large broken stone blocks start to tremble, roll and rise, assembling piece by piece into a second, even taller stone giant that stands up between the camera and the woman. The giant slowly raises one enormous open hand toward her, palm up. The woman stops walking.\n\nKeep the painted gouache texture and colors of the image throughout. Slow, heavy movement.\n\nAudio: stones grinding and rolling, a deep rumble growing louder. Music: none. Dialogue: none.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P09_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P09_v_start.png",
+    "last_frame": null,
+    "seconds": "8",
+    "video_prompt": "Wide view, the camera stays completely still. One continuous shot with no cuts.\n\nOn the bridge, the small woman in a coral cardigan walks away toward the cliff. In the foreground, the large broken stone blocks start to tremble, roll and rise, assembling piece by piece into a second, even taller stone giant that stands up between the camera and the woman. The giant slowly raises one enormous open hand toward her, palm up. The woman stops walking.\n\nKeep the painted gouache texture and colors of the image throughout. Slow, heavy movement.\n\nAudio: stones grinding and rolling, a deep rumble growing louder. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
     "project_name": "Et si - Ep06 - Geant"
   },
@@ -899,6 +937,25 @@
     "project_name": "Et si - Ep06 - Geant"
   },
   {
+    "ident": "P13-v",
+    "vertical_of": "P13",
+    "aspect_ratio": "9:16",
+    "title": "La main occupe tout son champ de vision (9:16)",
+    "anim_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P13_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P13_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
     "ident": "P14-v",
     "vertical_of": "P14",
     "aspect_ratio": "9:16",
@@ -975,6 +1032,25 @@
     "project_name": "Et si - Ep06 - Geant"
   },
   {
+    "ident": "P18-v",
+    "vertical_of": "P18",
+    "aspect_ratio": "9:16",
+    "title": "Mathieu attend et la regarde (9:16)",
+    "anim_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P18_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P18_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
     "ident": "P19-v",
     "vertical_of": "P19",
     "aspect_ratio": "9:16",
@@ -1032,6 +1108,139 @@
     "project_name": "Et si - Ep06 - Geant"
   },
   {
+    "ident": "P22-v",
+    "vertical_of": "P22",
+    "aspect_ratio": "9:16",
+    "title": "Mathieu, les yeux dans les siens (9:16)",
+    "anim_prompt": "Close-up of a man in a café, the camera stays completely still. One continuous shot with no cuts.\n\nHe looks at the woman sitting opposite him, just left of the camera, and says softly, in French: « Je suis désolé. » Small natural lip movement, one blink, his eyes stay on her. Nothing else moves.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: his quiet voice only. Music: none.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P22_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P22_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Close-up of a man in a café, the camera stays completely still. One continuous shot with no cuts.\n\nHe looks at the woman sitting opposite him, just left of the camera, and says softly, in French: « Je suis désolé. » Small natural lip movement, one blink, his eyes stay on her. Nothing else moves.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: his quiet voice only. Music: none.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P23-v",
+    "vertical_of": "P23",
+    "aspect_ratio": "9:16",
+    "title": "Elle ne répond pas tout de suite (9:16)",
+    "anim_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P23_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P23_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P24-v",
+    "vertical_of": "P24",
+    "aspect_ratio": "9:16",
+    "title": "Même plan que P20 (9:16)",
+    "anim_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P24_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P24_v_start.png",
+    "last_frame": null,
+    "seconds": "6",
+    "video_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P25-v",
+    "vertical_of": "P25",
+    "aspect_ratio": "9:16",
+    "title": "Ses mains à lui autour de sa tasse : des mains qui travaillent (9:16)",
+    "anim_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P25_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P25_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P26-v",
+    "vertical_of": "P26",
+    "aspect_ratio": "9:16",
+    "title": "Eux deux de profil, face à face, la fenêtre au fond (9:16)",
+    "anim_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P26_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P26_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P27-v",
+    "vertical_of": "P27",
+    "aspect_ratio": "9:16",
+    "title": "Elle cherche son regard (9:16)",
+    "anim_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P27_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P27_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Very slow, steady push-in toward the characters. The characters hold their pose with only subtle, natural movements. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P28-v",
+    "vertical_of": "P28",
+    "aspect_ratio": "9:16",
+    "title": "Il ne détourne pas les yeux ; la serveuse passe derrière lui (9:16)",
+    "anim_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P28_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P28_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "The camera stays completely still. Only subtle breathing and tiny natural movements of the characters. One continuous take with no cuts. Nobody enters or leaves the frame.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
     "ident": "P29-v",
     "vertical_of": "P29",
     "aspect_ratio": "9:16",
@@ -1070,11 +1279,49 @@
     "project_name": "Et si - Ep06 - Geant"
   },
   {
+    "ident": "P31-v",
+    "vertical_of": "P31",
+    "aspect_ratio": "9:16",
+    "title": "Il reçoit la phrase sans se défendre, hoche légèrement la tête (9:16)",
+    "anim_prompt": "Plan rapproché (contrechamp). Il reçoit la phrase sans se défendre, hoche légèrement la tête. Son : Ambiance café.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P31_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P31_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Plan rapproché (contrechamp). Il reçoit la phrase sans se défendre, hoche légèrement la tête. Son : Ambiance café.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
+    "ident": "P32-v",
+    "vertical_of": "P32",
+    "aspect_ratio": "9:16",
+    "title": "Ses doigts se desserrent autour de la tasse (9:16)",
+    "anim_prompt": "Close-up of two hands around a cream coffee cup on a marble table, the camera stays completely still. One continuous shot with no cuts.\n\nVery slowly, the fingers loosen their grip around the cup; the hands open and come to rest flat on the marble beside the saucer. Nothing else moves.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: a faint porcelain clink of the cup settling on its saucer. Music: none. Dialogue: none.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P32_v_start.png"
+      }
+    ],
+    "video_url": null,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P32_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Close-up of two hands around a cream coffee cup on a marble table, the camera stays completely still. One continuous shot with no cuts.\n\nVery slowly, the fingers loosen their grip around the cup; the hands open and come to rest flat on the marble beside the saucer. Nothing else moves.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: a faint porcelain clink of the cup settling on its saucer. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
+    "project_name": "Et si - Ep06 - Geant"
+  },
+  {
     "ident": "P33-v",
     "vertical_of": "P33",
     "aspect_ratio": "9:16",
     "title": "Ses mains ouvertes, les yeux baissés ; la main de Mathieu posée près de sa tasse (9:16)",
-    "anim_prompt": "Cadrage A. Ses mains ouvertes, les yeux baissés ; la main de Mathieu posée près de sa tasse. Son : Piano feutré, ambiance en retrait.",
+    "anim_prompt": "A small café at the end of the afternoon, the camera stays completely still. One continuous shot with no cuts.\n\nThe woman on the plum banquette sits with both hands resting open on the marble table beside her cup, her eyes lowered, her face calm and soft. She breathes slowly; one natural blink. Across the table, the man's forearm and hand rest still near his cup. Steam rises gently from the cup. Nothing else moves.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: quiet café ambience. Music: none. Dialogue: none.",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P33_v_start.png"
@@ -1084,7 +1331,7 @@
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P33_v_start.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Cadrage A. Ses mains ouvertes, les yeux baissés ; la main de Mathieu posée près de sa tasse. Son : Piano feutré, ambiance en retrait.\nKeep characters, clothing and set consistent with the first frame.",
+    "video_prompt": "A small café at the end of the afternoon, the camera stays completely still. One continuous shot with no cuts.\n\nThe woman on the plum banquette sits with both hands resting open on the marble table beside her cup, her eyes lowered, her face calm and soft. She breathes slowly; one natural blink. Across the table, the man's forearm and hand rest still near his cup. Steam rises gently from the cup. Nothing else moves.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: quiet café ambience. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
     "project_name": "Et si - Ep06 - Geant"
   },
@@ -1093,17 +1340,17 @@
     "vertical_of": "P34",
     "aspect_ratio": "9:16",
     "title": "Elle relève les yeux vers son visage (9:16)",
-    "anim_prompt": "Cadrage A. Elle relève les yeux vers son visage. Fondu au noir. Son : Piano.",
+    "anim_prompt": "A small café at the end of the afternoon, the camera stays completely still. One continuous shot with no cuts.\n\nThe woman on the plum banquette, her hands resting open on the marble table, slowly raises her eyes from the table to her brother's face, just above and to the right of the camera. Her look is calm and open, without a smile. She holds his gaze until the end. The man's hand stays still near his cup. Nothing else moves.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: quiet café ambience. Music: none. Dialogue: none.",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P34_v_start.png"
       }
     ],
-    "video_url": null,
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_y8i6bFRmU9wf2UQInaqrJtmr9Y9CzV4L.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Et_si_-_Ep06_-_Geant/P34_v_start.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Cadrage A. Elle relève les yeux vers son visage. Fondu au noir. Son : Piano.\nKeep characters, clothing and set consistent with the first frame.",
+    "video_prompt": "A small café at the end of the afternoon, the camera stays completely still. One continuous shot with no cuts.\n\nThe woman on the plum banquette, her hands resting open on the marble table, slowly raises her eyes from the table to her brother's face, just above and to the right of the camera. Her look is calm and open, without a smile. She holds his gaze until the end. The man's hand stays still near his cup. Nothing else moves.\n\nKeep the painted gouache texture and colors of the image throughout.\n\nAudio: quiet café ambience. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "7c4c1fa7-4822-4bbf-a277-66094bd5a246",
     "project_name": "Et si - Ep06 - Geant"
   }
