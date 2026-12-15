@@ -18,6 +18,24 @@
     "project_name": "Melusina et Sigfried - Ep03"
   },
   {
+    "ident": "P01",
+    "title": "Le sommet du Bock, nu, à l'aube",
+    "anim_prompt": "Static camera, the framing stays unchanged. Dawn on the bare summit: the wind bends the tall grass in slow waves, the leaves of the windswept oaks stir, golden mist drifts slowly in the valley below and the light grows warmer on the rocks. Nobody appears. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: wind over the grass, a few distant dawn birds. Music: none. Dialogue: none.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P01_0.png"
+      }
+    ],
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_AszbgHUJlxL6x9U2gr16WZvHykRWc56x.mp4",
+    "skip_night": false,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P01_0.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Static camera, the framing stays unchanged. Dawn on the bare summit: the wind bends the tall grass in slow waves, the leaves of the windswept oaks stir, golden mist drifts slowly in the valley below and the light grows warmer on the rocks. Nobody appears. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: wind over the grass, a few distant dawn birds. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "d7a7e86d-115e-4720-bb97-0ed1be8548b7",
+    "project_name": "Melusina et Sigfried - Ep03"
+  },
+  {
     "ident": "P02",
     "title": "La main de Mélusina sur la roche, l'or court dans les fissures",
     "anim_prompt": "Very slow push-in on the hand resting flat on the sandstone. Thin veins of warm golden light spread from her fingertips through the cracks of the rock, branching further and further, pulsing softly. Tiny grains of dust tremble on the stone. The hand stays still. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: a deep, low rumble rising from the rock, a soft shimmering sound. Music: none. Dialogue: none.",
@@ -57,6 +75,27 @@
     "project_name": "Melusina et Sigfried - Ep03"
   },
   {
+    "ident": "P03",
+    "title": "Le château sort du rocher",
+    "anim_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. The woman, crouching with her hand on the rock, slowly rises to her feet as rough ochre stones rise out of the living rock around her and the knight, slowly and steadily, like something waking from a long sleep: the walls of the square keep grow upward stone by stone, the timber hall and the wooden palisade take shape, golden light glowing in every crack. Dust and light float in the air. As the castle is completed, the golden glow fades from the stones and a thin plume of smoke rises from a roof. The two figures end standing side by side on the path, watching. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: deep grinding of stone rising, a low rumble that swells then settles, wind. Music: none. Dialogue: none.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P03_0.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P03_1.png"
+      }
+    ],
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_N3w5U69IN6c3XhOQlckUAk8gGgxWF3CX.mp4",
+    "skip_night": false,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P03_0.png",
+    "last_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P03_1.png",
+    "seconds": "8",
+    "video_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. The woman, crouching with her hand on the rock, slowly rises to her feet as rough ochre stones rise out of the living rock around her and the knight, slowly and steadily, like something waking from a long sleep: the walls of the square keep grow upward stone by stone, the timber hall and the wooden palisade take shape, golden light glowing in every crack. Dust and light float in the air. As the castle is completed, the golden glow fades from the stones and a thin plume of smoke rises from a roof. The two figures end standing side by side on the path, watching. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: deep grinding of stone rising, a low rumble that swells then settles, wind. Music: none. Dialogue: none.\nThe shot starts exactly on the first frame and moves with smooth, continuous motion to end exactly on the composition of the last frame. Keep characters, clothing, props and set identical between the two frames.",
+    "project_uid": "d7a7e86d-115e-4720-bb97-0ed1be8548b7",
+    "project_name": "Melusina et Sigfried - Ep03"
+  },
+  {
     "ident": "P04",
     "title": "Les villageois à genoux, un enfant touche le mur",
     "anim_prompt": "Static camera, wide shot. The villagers stay on their knees, frightened, some bowing their heads, a woman pulling her veil closer, all looking up at the castle. In the center, the small barefoot child presses his hand on the cliff rock, then slowly turns his head to look back at the villagers, curious and unafraid. Mist drifts on the river, smoke rises from the huts. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: anxious murmurs of a small crowd that fade into silence, calm river, wind. Music: none. Dialogue: none.",
@@ -71,6 +110,24 @@
     "last_frame": null,
     "seconds": "6",
     "video_prompt": "Static camera, wide shot. The villagers stay on their knees, frightened, some bowing their heads, a woman pulling her veil closer, all looking up at the castle. In the center, the small barefoot child presses his hand on the cliff rock, then slowly turns his head to look back at the villagers, curious and unafraid. Mist drifts on the river, smoke rises from the huts. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: anxious murmurs of a small crowd that fade into silence, calm river, wind. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "d7a7e86d-115e-4720-bb97-0ed1be8548b7",
+    "project_name": "Melusina et Sigfried - Ep03"
+  },
+  {
+    "ident": "P05",
+    "title": "Siegfried regarde le donjon",
+    "anim_prompt": "Slow push-in from a low angle. The man stands still at the foot of the square stone keep, looking up at it with pride and awe; his chest rises with a deep breath. His bright red cloak billows in the wind, golden clouds drift slowly behind the tower. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: strong wind, cloak flapping, faint chain-mail rustle. Music: none. Dialogue: none.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P05_0.png"
+      }
+    ],
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_ttHEiEJW8A39UhbmcXhXq3KoYepp2i5g.mp4",
+    "skip_night": false,
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P05_0.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Slow push-in from a low angle. The man stands still at the foot of the square stone keep, looking up at it with pride and awe; his chest rises with a deep breath. His bright red cloak billows in the wind, golden clouds drift slowly behind the tower. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: strong wind, cloak flapping, faint chain-mail rustle. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "d7a7e86d-115e-4720-bb97-0ed1be8548b7",
     "project_name": "Melusina et Sigfried - Ep03"
   },
@@ -216,6 +273,25 @@
     "project_name": "Melusina et Sigfried - Ep03"
   },
   {
+    "ident": "P01-v",
+    "vertical_of": "P01",
+    "aspect_ratio": "9:16",
+    "title": "Le sommet du Bock, nu, à l'aube (9:16)",
+    "anim_prompt": "Static camera, the framing stays unchanged. Dawn on the bare summit: the wind bends the tall grass in slow waves, the leaves of the windswept oaks stir, golden mist drifts slowly in the valley below and the light grows warmer on the rocks. Nobody appears. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: wind over the grass, a few distant dawn birds. Music: none. Dialogue: none.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P01_v_start.png"
+      }
+    ],
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_zTT0gpT17r0PtXEsLbDgYERiHejAl5fM.mp4",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P01_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Static camera, the framing stays unchanged. Dawn on the bare summit: the wind bends the tall grass in slow waves, the leaves of the windswept oaks stir, golden mist drifts slowly in the valley below and the light grows warmer on the rocks. Nobody appears. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: wind over the grass, a few distant dawn birds. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "d7a7e86d-115e-4720-bb97-0ed1be8548b7",
+    "project_name": "Melusina et Sigfried - Ep03"
+  },
+  {
     "ident": "P02-v",
     "vertical_of": "P02",
     "aspect_ratio": "9:16",
@@ -257,6 +333,28 @@
     "project_name": "Melusina et Sigfried - Ep03"
   },
   {
+    "ident": "P03-v",
+    "vertical_of": "P03",
+    "aspect_ratio": "9:16",
+    "title": "Le château sort du rocher (9:16)",
+    "anim_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. The woman, crouching with her hand on the rock, slowly rises to her feet as rough ochre stones rise out of the living rock around her and the knight, slowly and steadily, like something waking from a long sleep: the walls of the square keep grow upward stone by stone, the timber hall and the wooden palisade take shape, golden light glowing in every crack. Dust and light float in the air. As the castle is completed, the golden glow fades from the stones and a thin plume of smoke rises from a roof. The two figures end standing side by side on the path, watching. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: deep grinding of stone rising, a low rumble that swells then settles, wind. Music: none. Dialogue: none.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P03_v_start.png"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P03_v_end.png"
+      }
+    ],
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_gGPaa6iW9RQhuXVGJhSoRcieWCIfnQUO.mp4",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P03_v_start.png",
+    "last_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P03_v_end.png",
+    "seconds": "8",
+    "video_prompt": "Locked-off static camera, the framing stays exactly the same for the whole shot. The woman, crouching with her hand on the rock, slowly rises to her feet as rough ochre stones rise out of the living rock around her and the knight, slowly and steadily, like something waking from a long sleep: the walls of the square keep grow upward stone by stone, the timber hall and the wooden palisade take shape, golden light glowing in every crack. Dust and light float in the air. As the castle is completed, the golden glow fades from the stones and a thin plume of smoke rises from a roof. The two figures end standing side by side on the path, watching. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: deep grinding of stone rising, a low rumble that swells then settles, wind. Music: none. Dialogue: none.\nThe shot starts exactly on the first frame and moves with smooth, continuous motion to end exactly on the composition of the last frame. Keep characters, clothing, props and set identical between the two frames.",
+    "project_uid": "d7a7e86d-115e-4720-bb97-0ed1be8548b7",
+    "project_name": "Melusina et Sigfried - Ep03"
+  },
+  {
     "ident": "P04-v",
     "vertical_of": "P04",
     "aspect_ratio": "9:16",
@@ -272,6 +370,25 @@
     "last_frame": null,
     "seconds": "6",
     "video_prompt": "Static camera, wide shot. The villagers stay on their knees, frightened, some bowing their heads, a woman pulling her veil closer, all looking up at the castle. In the center, the small barefoot child presses his hand on the cliff rock, then slowly turns his head to look back at the villagers, curious and unafraid. Mist drifts on the river, smoke rises from the huts. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: anxious murmurs of a small crowd that fade into silence, calm river, wind. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
+    "project_uid": "d7a7e86d-115e-4720-bb97-0ed1be8548b7",
+    "project_name": "Melusina et Sigfried - Ep03"
+  },
+  {
+    "ident": "P05-v",
+    "vertical_of": "P05",
+    "aspect_ratio": "9:16",
+    "title": "Siegfried regarde le donjon (9:16)",
+    "anim_prompt": "Slow push-in from a low angle. The man stands still at the foot of the square stone keep, looking up at it with pride and awe; his chest rises with a deep breath. His bright red cloak billows in the wind, golden clouds drift slowly behind the tower. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: strong wind, cloak flapping, faint chain-mail rustle. Music: none. Dialogue: none.",
+    "images": [
+      {
+        "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P05_v_start.png"
+      }
+    ],
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_arCMVsWmInDqbA7lrgJEeT0ULhKF7ilN.mp4",
+    "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P05_v_start.png",
+    "last_frame": null,
+    "seconds": "4",
+    "video_prompt": "Slow push-in from a low angle. The man stands still at the foot of the square stone keep, looking up at it with pride and awe; his chest rises with a deep breath. His bright red cloak billows in the wind, golden clouds drift slowly behind the tower. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: strong wind, cloak flapping, faint chain-mail rustle. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "d7a7e86d-115e-4720-bb97-0ed1be8548b7",
     "project_name": "Melusina et Sigfried - Ep03"
   },
