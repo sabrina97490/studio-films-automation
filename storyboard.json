@@ -122,7 +122,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P05_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_ttHEiEJW8A39UhbmcXhXq3KoYepp2i5g.mp4",
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_RStd4ES3S2NtR7JxZGMuJXMcBYgbnGU1.mp4",
     "skip_night": false,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P05_0.png",
     "last_frame": null,
@@ -152,18 +152,18 @@
   {
     "ident": "P06",
     "title": "La banderole « LUCILINBURHUC »",
-    "anim_prompt": "Static camera, close-up. The long blank parchment scroll slowly unrolls from left to right against the rough stone wall, revealing more and more of its smooth empty surface, then settles and hangs still. Warm morning light grazes its texture and frayed edges. The parchment stays completely blank. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft rustle of parchment unrolling, light wind. Music: none. Dialogue: none.",
+    "anim_prompt": "Static camera, close-up. The parchment scroll hangs against the rough stone wall, the word written on it in dark brown ink. A very light breeze makes the parchment breathe gently, a barely visible ripple across its surface; the written word moves with the parchment and stays perfectly sharp, legible and unchanged. Warm morning light slowly brightens on the parchment, a few specks of dust float in the sunbeam. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft rustle of parchment, light wind. Music: none. Dialogue: none.",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P06_0.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_RzsAEolX9Vm2pey7xQYU8KK3PZRJ9FJs.mp4",
+    "video_url": null,
     "skip_night": false,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P06_0.png",
     "last_frame": null,
     "seconds": "6",
-    "video_prompt": "Static camera, close-up. The long blank parchment scroll slowly unrolls from left to right against the rough stone wall, revealing more and more of its smooth empty surface, then settles and hangs still. Warm morning light grazes its texture and frayed edges. The parchment stays completely blank. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft rustle of parchment unrolling, light wind. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
+    "video_prompt": "Static camera, close-up. The parchment scroll hangs against the rough stone wall, the word written on it in dark brown ink. A very light breeze makes the parchment breathe gently, a barely visible ripple across its surface; the written word moves with the parchment and stays perfectly sharp, legible and unchanged. Warm morning light slowly brightens on the parchment, a few specks of dust float in the sunbeam. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft rustle of parchment, light wind. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "d7a7e86d-115e-4720-bb97-0ed1be8548b7",
     "project_name": "Melusina et Sigfried - Ep03"
   },
@@ -264,7 +264,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P01_v_start.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_zTT0gpT17r0PtXEsLbDgYERiHejAl5fM.mp4",
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_5PHAqVP7zyCDFaNIfpsYPJEE9oTClmZj.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P01_v_start.png",
     "last_frame": null,
     "seconds": "4",
@@ -384,7 +384,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P05_v_start.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_arCMVsWmInDqbA7lrgJEeT0ULhKF7ilN.mp4",
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_FlZJ2aBuDZaVpX8IHGSGdIYmm26sWltR.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P05_v_start.png",
     "last_frame": null,
     "seconds": "4",
@@ -416,17 +416,17 @@
     "vertical_of": "P06",
     "aspect_ratio": "9:16",
     "title": "La banderole « LUCILINBURHUC » (9:16)",
-    "anim_prompt": "Static camera, close-up. The long blank parchment scroll slowly unrolls from left to right against the rough stone wall, revealing more and more of its smooth empty surface, then settles and hangs still. Warm morning light grazes its texture and frayed edges. The parchment stays completely blank. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft rustle of parchment unrolling, light wind. Music: none. Dialogue: none.",
+    "anim_prompt": "Static camera, close-up. The parchment scroll hangs against the rough stone wall, the word written on it in dark brown ink. A very light breeze makes the parchment breathe gently, a barely visible ripple across its surface; the written word moves with the parchment and stays perfectly sharp, legible and unchanged. Warm morning light slowly brightens on the parchment, a few specks of dust float in the sunbeam. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft rustle of parchment, light wind. Music: none. Dialogue: none.",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P06_v_start.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_lgV8h6Qv2HUAG9azev8sk85bFtae3MtA.mp4",
+    "video_url": null,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P06_v_start.png",
     "last_frame": null,
     "seconds": "6",
-    "video_prompt": "Static camera, close-up. The long blank parchment scroll slowly unrolls from left to right against the rough stone wall, revealing more and more of its smooth empty surface, then settles and hangs still. Warm morning light grazes its texture and frayed edges. The parchment stays completely blank. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft rustle of parchment unrolling, light wind. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
+    "video_prompt": "Static camera, close-up. The parchment scroll hangs against the rough stone wall, the word written on it in dark brown ink. A very light breeze makes the parchment breathe gently, a barely visible ripple across its surface; the written word moves with the parchment and stays perfectly sharp, legible and unchanged. Warm morning light slowly brightens on the parchment, a few specks of dust float in the sunbeam. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft rustle of parchment, light wind. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "d7a7e86d-115e-4720-bb97-0ed1be8548b7",
     "project_name": "Melusina et Sigfried - Ep03"
   },
