@@ -206,7 +206,7 @@
   {
     "ident": "P09",
     "title": "Premier samedi : elle entre dans la chambre et sourit",
-    "anim_prompt": "Static camera, medium shot. At the end of the torch-lit passage, the woman stands on the threshold of the heavy oak door, half-turned back toward the camera. She gives a soft, reassuring smile, holds the look for a moment, then turns away and steps slowly into the room, disappearing into the pale blue-silver light. The torch flickers on the sandstone walls. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft footsteps on flagstones, crackling torch, faint water dripping from the room. Music: none. Dialogue: none.",
+    "anim_prompt": "Static camera, medium shot. At the end of the torch-lit passage, the woman stands on the threshold of the heavy oak door, half-turned back toward the camera. She gives a soft, reassuring smile, holds the look for a moment, then turns away and steps slowly into the room, disappearing into the pale blue-silver light. The torch flickers on the sandstone walls. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft footsteps on flagstones, crackling torch, faint water dripping from the room. Music: none. Dialogue: none.\nNegatif prompt : fading out, disappearing, becoming transparent, ghost, dissolving",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P09_0.png"
@@ -217,7 +217,7 @@
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P09_0.png",
     "last_frame": null,
     "seconds": "6",
-    "video_prompt": "Static camera, medium shot. At the end of the torch-lit passage, the woman stands on the threshold of the heavy oak door, half-turned back toward the camera. She gives a soft, reassuring smile, holds the look for a moment, then turns away and steps slowly into the room, disappearing into the pale blue-silver light. The torch flickers on the sandstone walls. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft footsteps on flagstones, crackling torch, faint water dripping from the room. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
+    "video_prompt": "Static camera, medium shot. At the end of the torch-lit passage, the woman stands on the threshold of the heavy oak door, half-turned back toward the camera. She gives a soft, reassuring smile, holds the look for a moment, then turns away and steps slowly into the room, disappearing into the pale blue-silver light. The torch flickers on the sandstone walls. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft footsteps on flagstones, crackling torch, faint water dripping from the room. Music: none. Dialogue: none.\nNegatif prompt : fading out, disappearing, becoming transparent, ghost, dissolving\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "d7a7e86d-115e-4720-bb97-0ed1be8548b7",
     "project_name": "Melusina et Sigfried - Ep03"
   },
@@ -346,7 +346,7 @@
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P03_v_end.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_gGPaa6iW9RQhuXVGJhSoRcieWCIfnQUO.mp4",
+    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_miCJGal3ANxDkfKLzqBjjluVOZQ95vZT.mp4",
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P03_v_start.png",
     "last_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P03_v_end.png",
     "seconds": "8",
@@ -473,17 +473,17 @@
     "vertical_of": "P09",
     "aspect_ratio": "9:16",
     "title": "Premier samedi : elle entre dans la chambre et sourit (9:16)",
-    "anim_prompt": "Static camera, medium shot. At the end of the torch-lit passage, the woman stands on the threshold of the heavy oak door, half-turned back toward the camera. She gives a soft, reassuring smile, holds the look for a moment, then turns away and steps slowly into the room, disappearing into the pale blue-silver light. The torch flickers on the sandstone walls. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft footsteps on flagstones, crackling torch, faint water dripping from the room. Music: none. Dialogue: none.",
+    "anim_prompt": "Static camera, medium shot. At the end of the torch-lit passage, the woman stands on the threshold of the heavy oak door, half-turned back toward the camera. She gives a soft, reassuring smile, holds the look for a moment, then turns away and steps slowly into the room, disappearing into the pale blue-silver light. The torch flickers on the sandstone walls. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft footsteps on flagstones, crackling torch, faint water dripping from the room. Music: none. Dialogue: none.\nNegatif prompt : fading out, disappearing, becoming transparent, ghost, dissolving",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P09_v_start.png"
       }
     ],
-    "video_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-2.5/task_FmabNcpN8OuAy69bHVE2gIzinAYD6jB3.mp4",
+    "video_url": null,
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P09_v_start.png",
     "last_frame": null,
     "seconds": "6",
-    "video_prompt": "Static camera, medium shot. At the end of the torch-lit passage, the woman stands on the threshold of the heavy oak door, half-turned back toward the camera. She gives a soft, reassuring smile, holds the look for a moment, then turns away and steps slowly into the room, disappearing into the pale blue-silver light. The torch flickers on the sandstone walls. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft footsteps on flagstones, crackling torch, faint water dripping from the room. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
+    "video_prompt": "Static camera, medium shot. At the end of the torch-lit passage, the woman stands on the threshold of the heavy oak door, half-turned back toward the camera. She gives a soft, reassuring smile, holds the look for a moment, then turns away and steps slowly into the room, disappearing into the pale blue-silver light. The torch flickers on the sandstone walls. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: soft footsteps on flagstones, crackling torch, faint water dripping from the room. Music: none. Dialogue: none.\nNegatif prompt : fading out, disappearing, becoming transparent, ghost, dissolving\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "d7a7e86d-115e-4720-bb97-0ed1be8548b7",
     "project_name": "Melusina et Sigfried - Ep03"
   },
