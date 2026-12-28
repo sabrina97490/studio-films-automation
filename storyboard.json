@@ -188,7 +188,7 @@
   {
     "ident": "P08",
     "title": "L'anneau d'argent bleuté",
-    "anim_prompt": "Static camera, close-up insert. The woman's slender fingers gently slide the silver ring with a bluish sheen down to the base of the man's ring finger, the finger next to his little finger, then rest lightly on his hand. The ring stays on that same finger from start to finish; his other fingers stay bare and still. The ring catches the light with a ripple of blue, like river water. The thin golden thread glints on his wrist. White petals drift out of focus behind. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: bells fading in the distance, a soft shimmer. Music: none. Dialogue: none.",
+    "anim_prompt": "Static camera, close-up insert. The woman's slender fingers gently slide the silver ring with a bluish sheen down to the base of the man's ring finger, the finger next to his little finger, then rest lightly on his hand. The ring stays on that same finger from start to finish; his other fingers stay bare and still. The ring catches the light with a ripple of blue, like river water. The thin golden thread glints on his wrist. White petals drift out of focus behind. All her fingers stay attached and naturally shaped while her hand moves. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: bells fading in the distance, a soft shimmer. Music: none. Dialogue: none.",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P08_0.png"
@@ -199,7 +199,7 @@
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P08_0.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Static camera, close-up insert. The woman's slender fingers gently slide the silver ring with a bluish sheen down to the base of the man's ring finger, the finger next to his little finger, then rest lightly on his hand. The ring stays on that same finger from start to finish; his other fingers stay bare and still. The ring catches the light with a ripple of blue, like river water. The thin golden thread glints on his wrist. White petals drift out of focus behind. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: bells fading in the distance, a soft shimmer. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
+    "video_prompt": "Static camera, close-up insert. The woman's slender fingers gently slide the silver ring with a bluish sheen down to the base of the man's ring finger, the finger next to his little finger, then rest lightly on his hand. The ring stays on that same finger from start to finish; his other fingers stay bare and still. The ring catches the light with a ripple of blue, like river water. The thin golden thread glints on his wrist. White petals drift out of focus behind. All her fingers stay attached and naturally shaped while her hand moves. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: bells fading in the distance, a soft shimmer. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "d7a7e86d-115e-4720-bb97-0ed1be8548b7",
     "project_name": "Melusina et Sigfried - Ep03"
   },
@@ -454,7 +454,7 @@
     "vertical_of": "P08",
     "aspect_ratio": "9:16",
     "title": "L'anneau d'argent bleuté (9:16)",
-    "anim_prompt": "Static camera, close-up insert. The woman's slender fingers gently slide the silver ring with a bluish sheen down to the base of the man's ring finger, the finger next to his little finger, then rest lightly on his hand. The ring stays on that same finger from start to finish; his other fingers stay bare and still. The ring catches the light with a ripple of blue, like river water. The thin golden thread glints on his wrist. White petals drift out of focus behind. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: bells fading in the distance, a soft shimmer. Music: none. Dialogue: none.",
+    "anim_prompt": "Static camera, close-up insert. The woman's slender fingers gently slide the silver ring with a bluish sheen down to the base of the man's ring finger, the finger next to his little finger, then rest lightly on his hand. The ring stays on that same finger from start to finish; his other fingers stay bare and still. The ring catches the light with a ripple of blue, like river water. The thin golden thread glints on his wrist. White petals drift out of focus behind. All her fingers stay attached and naturally shaped while her hand moves. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: bells fading in the distance, a soft shimmer. Music: none. Dialogue: none.",
     "images": [
       {
         "url": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P08_v_start.png"
@@ -464,7 +464,7 @@
     "first_frame": "https://raw.githubusercontent.com/sabrina97490/studio-films-automation/main/images/Melusina_et_Sigfried_-_Ep03/P08_v_start.png",
     "last_frame": null,
     "seconds": "4",
-    "video_prompt": "Static camera, close-up insert. The woman's slender fingers gently slide the silver ring with a bluish sheen down to the base of the man's ring finger, the finger next to his little finger, then rest lightly on his hand. The ring stays on that same finger from start to finish; his other fingers stay bare and still. The ring catches the light with a ripple of blue, like river water. The thin golden thread glints on his wrist. White petals drift out of focus behind. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: bells fading in the distance, a soft shimmer. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
+    "video_prompt": "Static camera, close-up insert. The woman's slender fingers gently slide the silver ring with a bluish sheen down to the base of the man's ring finger, the finger next to his little finger, then rest lightly on his hand. The ring stays on that same finger from start to finish; his other fingers stay bare and still. The ring catches the light with a ripple of blue, like river water. The thin golden thread glints on his wrist. White petals drift out of focus behind. All her fingers stay attached and naturally shaped while her hand moves. One continuous take with no cuts. The hand-painted illustration style stays unchanged throughout.\nAudio: bells fading in the distance, a soft shimmer. Music: none. Dialogue: none.\nKeep characters, clothing and set consistent with the first frame.",
     "project_uid": "d7a7e86d-115e-4720-bb97-0ed1be8548b7",
     "project_name": "Melusina et Sigfried - Ep03"
   },
